@@ -1,0 +1,17 @@
+\begin{tabular}{@{}lcrrrr@{}}
+\toprule
+Pruning stage & Cols (mean) & Val ($x$+$\cdot$) & Val ($x$+N+$\cdot$) & Val (floor) & T-Social \\
+\midrule
+Full S + C (unpruned pool) & 27--35 (30.2) & 0.6905 & 0.6998 & 0.4670 & 2776\,s (46.3\,m) \\
+Drop mask \& monotone cols & 19--27 (22.2) & 0.6900 & 0.7004 & 0.4584 & 2776\,s \\
+Drop C (all 6 S primitives) & 12--20 (15.2) & 0.6897 & 0.6994 & 0.4303 & 2768\,s \\
+Step 1: drop $k$-core & 11--19 (14.2) & 0.6900 & 0.6993 & 0.4306 & 2646\,s \\
+Step 2: drop clustering & 10--18 (13.2) & 0.6888 & 0.7003 & 0.4252 & 1973\,s \\
+Step 3: drop 2-hop & 9--17 (12.2) & 0.6886 & 0.6985 & 0.4283 & 77.4\,s \\
+Step 4: drop PageRank & 8--16 (11.2) & 0.6877 & 0.6975 & 0.4142 & 8.8\,s \\
+Step 5: drop 1-hop nb.\ deg. & 4--12 (7.2) & 0.6783 & 0.6949 & 0.2783 & 6.0\,s \\
+Attributes only (no structure) & 0 (0.0) & 0.6531 & 0.6879 & -- & 0.0\,s \\
+\midrule \textbf{$\mathbf{S_{\text{core}}}$: Step 3 without $d_{\text{tot}}$} & \textbf{8--16 (11.2)} & \textbf{0.6886} & \textbf{0.6985} & \textbf{0.4282} & \textbf{77.4\,s (36$\times$)} \\
+\botrule
+\end{tabular}
+\footnotetext{Mean validation AUPRC across the eight multi-feature development datasets (10 splits, fixed learner; test masks untouched). Steps 1--5 remove one primitive at a time; column counts give the range and mean over the eight datasets. $\mathrm{S}_{\text{core}}$ is the Step~3 set without the total degree $d_{\text{tot}}$.}

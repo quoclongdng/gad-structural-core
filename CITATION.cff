@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "How Much Graph Structure Is Enough? A Validation-Pruned Tree Baseline for Supervised Graph Anomaly Detection"
+type: software
+authors:
+  - family-names: Nguyen
+    given-names: Quoc Long
+    email: nguyenquoclong1@dtu.edu.vn
+    affiliation: "School of Data & Artificial Intelligence, Duy Tan University, Da Nang, Viet Nam"
+    orcid: "https://orcid.org/0009-0004-3407-1728"
+  - family-names: Mai
+    given-names: Thi Thanh Truc
+    affiliation: "School of Data & Artificial Intelligence, Duy Tan University, Da Nang, Viet Nam"
+    orcid: "https://orcid.org/0009-0008-7529-437X"
+  - family-names: Nguyen
+    given-names: Phuc Minh Tu
+    affiliation: "School of Data & Artificial Intelligence, Duy Tan University, Da Nang, Viet Nam"
+    orcid: "https://orcid.org/0009-0007-8524-1565"
+license: MIT

@@ -1,0 +1,16 @@
+\begin{tabular}{@{}lrrllllr@{}}
+\toprule
+Dataset & \makecell[r]{Voronoi $N_{\text{eff}}$\\(test / pos)} & \makecell[r]{RCM $N_{\text{eff}}$\\(test / pos)} & $\Delta$ & RCM-200 CI & Vor-200 CI & Vor-500 CI & $p_{\text{Holm}}$ \\
+\midrule
+Reddit & 6.0 / 3.4 & 194.7 / 73.2 & +0.004 & [$-$0.003, +0.012] & [$-$0.007, +0.020] & [$-$0.004, +0.011] & 0.647 \\
+Weibo & 25.5 / 19.9 & 194.6 / 31.0 & +0.005 & [+0.001, +0.010] & [+0.001, +0.012] & [+0.002, +0.011] & 0.024 \\
+Amazon & 11.9 / 14.4 & 169.3 / 56.8 & $-$0.003 & [$-$0.015, +0.010] & [$-$0.017, +0.014] & [$-$0.015, +0.008] & 1.000 \\
+YelpChi & 83.0 / 74.9 & 196.7 / 158.4 & +0.014 & [+0.006, +0.023] & [+0.006, +0.022] & [+0.007, +0.023] & 0.018 \\
+T-Finance & 12.4 / 11.4 & 198.6 / 54.4 & +0.003 & [+0.000, +0.006] & [$-$0.001, +0.006] & [+0.001, +0.007] & 0.160 \\
+Elliptic & 17.6 / 14.7 & 59.3 / 31.9 & +0.001 & [$-$0.004, +0.007] & [$-$0.004, +0.009] & [$-$0.004, +0.006] & 1.000 \\
+Tolokers & 29.1 / 21.0 & 190.7 / 116.3 & +0.030 & [+0.018, +0.042] & [+0.020, +0.041] & [+0.017, +0.040] & 0.018 \\
+Questions & 24.6 / 16.2 & 197.3 / 88.5 & +0.007 & [+0.001, +0.013] & [+0.001, +0.013] & [$-$0.001, +0.011] & 0.160 \\
+T-Social & 14.9 / 8.4 & 200.0 / 20.6 & +0.016 & [+0.009, +0.031] & [+0.012, +0.023] & [+0.012, +0.026] & 0.018 \\
+\botrule
+\end{tabular}
+\footnotetext{Block-size balance ($N_{\text{eff}} = 1/\sum p_i^2$ on test nodes and positive test nodes) and 95\% confidence-interval sensitivity for tuned $(\mathrm{U}_{\text{core}}\text{+N}) - \text{XGB-Graph}$ across Size-Balanced RCM ($G=200$) and Voronoi-BFS ($G=200, 500$), with two-sided Holm--Bonferroni adjusted $p$-values under RCM-200.}

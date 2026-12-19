@@ -1,0 +1,195 @@
+diff --git a/models/detector.py b/models/detector.py
+index 0384c1b..637e2eb 100644
+--- a/models/detector.py
++++ b/models/detector.py
+@@ -14,6 +14,11 @@ import psutil, os
+ from catboost import Pool, CatBoostClassifier, CatBoostRegressor, sum_models
+ 
+ 
++
++def _to_np(a):
++    # added for this study: store the score of every test node at the selected epoch
++    return a.detach().float().cpu().numpy().copy() if hasattr(a, 'detach') else np.asarray(a, dtype=np.float32).copy()
++
+ class BaseDetector(object):
+     def __init__(self, train_config, model_config, data):
+         self.model_config = model_config
+@@ -89,6 +94,7 @@ class BaseGNNDetector(BaseDetector):
+                 self.patience_knt = 0
+                 self.best_score = val_score[self.train_config['metric']]
+                 test_score = self.eval(test_labels, probs[self.test_mask])
++                self.best_test_probs = _to_np(probs[self.test_mask])
+                 print('Epoch {}, Loss {:.4f}, Val AUC {:.4f}, PRC {:.4f}, RecK {:.4f}, test AUC {:.4f}, PRC {:.4f}, RecK {:.4f}'.format(
+                     e, loss, val_score['AUROC'], val_score['AUPRC'], val_score['RecK'],
+                     test_score['AUROC'], test_score['AUPRC'], test_score['RecK']))
+@@ -130,6 +136,7 @@ class HeteroGNNDetector(BaseDetector):
+                 self.patience_knt = 0
+                 self.best_score = val_score[self.train_config['metric']]
+                 test_score = self.eval(test_labels, probs[self.test_mask])
++                self.best_test_probs = _to_np(probs[self.test_mask])
+                 print('Epoch {}, Loss {:.4f}, Val AUC {:.4f}, PRC {:.4f}, RecK {:.4f}, test AUC {:.4f}, PRC {:.4f}, RecK {:.4f}'.format(
+                     e, loss, val_score['AUROC'], val_score['AUPRC'], val_score['RecK'],
+                     test_score['AUROC'], test_score['AUPRC'], test_score['RecK']))
+@@ -172,6 +179,7 @@ class CAREGNNDetector(BaseDetector):
+                 self.patience_knt = 0
+                 self.best_score = val_score[self.train_config['metric']]
+                 test_score = self.eval(test_labels, probs[self.test_mask])
++                self.best_test_probs = _to_np(probs[self.test_mask])
+                 print('Epoch {}, Loss {:.4f}, Val AUC {:.4f}, PRC {:.4f}, RecK {:.4f}, test AUC {:.4f}, PRC {:.4f}, RecK {:.4f}'.format(
+                     e, loss, val_score['AUROC'], val_score['AUPRC'], val_score['RecK'],
+                     test_score['AUROC'], test_score['AUPRC'], test_score['RecK']))
+@@ -222,6 +230,7 @@ class NAGNNDetector(BaseDetector):
+                 self.patience_knt = 0
+                 self.best_score = val_score[self.train_config['metric']]
+                 test_score = self.eval(test_labels, probs[self.test_mask])
++                self.best_test_probs = _to_np(probs[self.test_mask])
+                 print('Loss {:.4f}, Val AUC {:.4f}, PRC {:.4f}, RecK {:.4f}, test AUC {:.4f}, PRC {:.4f}, RecK {:.4f}'.format(
+                     loss, val_score['AUROC'], val_score['AUPRC'], val_score['RecK'],
+                     test_score['AUROC'], test_score['AUPRC'], test_score['RecK']))
+@@ -253,6 +262,7 @@ class SVMDetector(BaseDetector):
+         val_score = self.eval(val_y, pred_val_y)
+         self.best_score = val_score[self.train_config['metric']]
+         test_score = self.eval(test_y, pred_y)
++        self.best_test_probs = _to_np(pred_y)
+         return test_score
+ 
+ 
+@@ -277,6 +287,7 @@ class KNNDetector(BaseDetector):
+         val_score = self.eval(val_y, pred_val_y)
+         self.best_score = val_score[self.train_config['metric']]
+         test_score = self.eval(test_y, pred_y)
++        self.best_test_probs = _to_np(pred_y)
+         return test_score
+ 
+ 
+@@ -303,6 +314,7 @@ class XGBODDetector(BaseDetector):
+         val_score = self.eval(val_y, pred_val_y)
+         self.best_score = val_score[self.train_config['metric']]
+         test_score = self.eval(test_y, pred_y)
++        self.best_test_probs = _to_np(pred_y)
+         return test_score
+ 
+ 
+@@ -311,7 +323,7 @@ class XGBoostDetector(BaseDetector):
+         super().__init__(train_config, model_config, data)
+         import xgboost as xgb
+         eval_metric = roc_auc_score if train_config['metric'] == "AUROC" else average_precision_score
+-        self.model = xgb.XGBClassifier(tree_method='gpu_hist', eval_metric=eval_metric, **model_config)
++        self.model = xgb.XGBClassifier(tree_method='hist', eval_metric=eval_metric, **model_config)
+ 
+     def train(self):
+         train_X = self.source_graph.ndata['feature'][self.train_mask].cpu().numpy()
+@@ -328,6 +340,7 @@ class XGBoostDetector(BaseDetector):
+         val_score = self.eval(val_y, pred_val_y)
+         self.best_score = val_score[self.train_config['metric']]
+         test_score = self.eval(test_y, pred_y)
++        self.best_test_probs = _to_np(pred_y)
+         return test_score
+ 
+ 
+@@ -336,7 +349,7 @@ class XGBNADetector(BaseDetector):
+         super().__init__(train_config, model_config, data)
+         import xgboost as xgb
+         eval_metric = roc_auc_score if train_config['metric'] == "AUROC" else average_precision_score
+-        self.model = xgb.XGBClassifier(tree_method='gpu_hist', eval_metric=eval_metric, **model_config)
++        self.model = xgb.XGBClassifier(tree_method='hist', eval_metric=eval_metric, **model_config)
+         self.aggregate = dglnn.GINConv(None, activation=None, init_eps=0,
+                                  aggregator_type='mean').to(self.train_config['device'])
+ 
+@@ -365,6 +378,7 @@ class XGBNADetector(BaseDetector):
+         val_score = self.eval(val_y, pred_val_y)
+         self.best_score = val_score[self.train_config['metric']]
+         test_score = self.eval(test_y, pred_y)
++        self.best_test_probs = _to_np(pred_y)
+         return test_score
+ 
+ 
+@@ -373,7 +387,7 @@ class XGBGraphDetector(BaseDetector):
+         super().__init__(train_config, model_config, data)
+         import xgboost as xgb
+         eval_metric = roc_auc_score if train_config['metric'] == "AUROC" else average_precision_score
+-        self.model = xgb.XGBClassifier(tree_method='gpu_hist', eval_metric=eval_metric, verbose=2, **model_config)
++        self.model = xgb.XGBClassifier(tree_method='hist', eval_metric=eval_metric, verbose=2, **model_config)
+         gnn = GIN_noparam(**model_config).to(self.source_graph.device)
+         new_feat = gnn(self.source_graph)
+         if self.train_config['inductive'] == True:
+@@ -397,6 +411,7 @@ class XGBGraphDetector(BaseDetector):
+         val_score = self.eval(val_y, pred_val_y)
+         self.best_score = val_score[self.train_config['metric']]
+         test_score = self.eval(test_y, pred_y)
++        self.best_test_probs = _to_np(pred_y)
+         return test_score
+ 
+ 
+@@ -424,6 +439,7 @@ class RFDetector(BaseDetector):
+         val_score = self.eval(val_y, pred_val_y)
+         self.best_score = val_score[self.train_config['metric']]
+         test_score = self.eval(test_y, pred_y)
++        self.best_test_probs = _to_np(pred_y)
+         return test_score
+ 
+ 
+@@ -458,6 +474,7 @@ class RFGraphDetector(BaseDetector):
+         val_score = self.eval(val_y, pred_val_y)
+         self.best_score = val_score[self.train_config['metric']]
+         test_score = self.eval(test_y, pred_y)
++        self.best_test_probs = _to_np(pred_y)
+         return test_score
+ 
+ 
+@@ -504,6 +521,7 @@ class GASDetector(BaseDetector):
+                 self.patience_knt = 0
+                 self.best_score = val_score[self.train_config['metric']]
+                 test_score = self.eval(test_labels, probs[self.test_mask])
++                self.best_test_probs = _to_np(probs[self.test_mask])
+             else:
+                 self.patience_knt += 1
+                 if self.patience_knt > self.train_config['patience']:
+@@ -548,6 +566,7 @@ class KNNGCNDetector(BaseDetector):
+                 self.patience_knt = 0
+                 self.best_score = val_score[self.train_config['metric']]
+                 test_score = self.eval(test_labels, probs[self.test_mask])
++                self.best_test_probs = _to_np(probs[self.test_mask])
+             else:
+                 self.patience_knt += 1
+                 if self.patience_knt > self.train_config['patience']:
+@@ -606,6 +625,7 @@ class GHRNDetector(BaseDetector):
+                 self.patience_knt = 0
+                 self.best_score = val_score[self.train_config['metric']]
+                 test_score = self.eval(test_labels, probs[self.test_mask])
++                self.best_test_probs = _to_np(probs[self.test_mask])
+                 print('Loss {:.4f}, Val AUC {:.4f}, PRC {:.4f}, RecK {:.4f}, test AUC {:.4f}, PRC {:.4f}, RecK {:.4f}'.format(
+                     loss, val_score['AUROC'], val_score['AUPRC'], val_score['RecK'],
+                     test_score['AUROC'], test_score['AUPRC'], test_score['RecK']))
+@@ -678,6 +698,7 @@ class PCGNNDetector(BaseDetector):
+                 self.patience_knt = 0
+                 self.best_score = val_score[self.train_config['metric']]
+                 test_score = self.eval(test_labels, probs[self.test_mask])
++                self.best_test_probs = _to_np(probs[self.test_mask])
+             else:
+                 self.patience_knt += 1
+                 if self.patience_knt > self.train_config['patience']:
+@@ -740,6 +761,7 @@ class DCIDetector(BaseDetector):
+                 self.patience_knt = 0
+                 self.best_score = val_score[self.train_config['metric']]
+                 test_score = self.eval(test_labels, probs[self.test_mask])
++                self.best_test_probs = _to_np(probs[self.test_mask])
+                 print(
+                     'Loss {:.4f}, Val AUC {:.4f}, PRC {:.4f}, RecK {:.4f}, test AUC {:.4f}, PRC {:.4f}, RecK {:.4f}'.format(
+                         loss, val_score['AUROC'], val_score['AUPRC'], val_score['RecK'],
+@@ -867,6 +889,7 @@ class BGNNDetector(BaseDetector):
+                 self.patience_knt = 0
+                 self.best_score = val_score[self.train_config['metric']]
+                 test_score = self.eval(test_labels, probs[self.test_mask])
++                self.best_test_probs = _to_np(probs[self.test_mask])
+                 print('Loss {:.4f}, Val AUC {:.4f}, PRC {:.4f}, RecK {:.4f}, test AUC {:.4f}, PRC {:.4f}, RecK {:.4f}'.format(
+                     loss, val_score['AUROC'], val_score['AUPRC'], val_score['RecK'],
+                     test_score['AUROC'], test_score['AUPRC'], test_score['RecK']))
+@@ -953,6 +976,7 @@ class H2FDetector(BaseDetector):
+                 self.patience_knt = 0
+                 self.best_score = val_score[self.train_config['metric']]
+                 test_score = self.eval(test_labels, probs[self.test_mask])
++                self.best_test_probs = _to_np(probs[self.test_mask])
+                 print('Epoch {}, Loss {:.4f}, Val AUC {:.4f}, PRC {:.4f}, RecK {:.4f}, test AUC {:.4f}, PRC {:.4f}, RecK {:.4f}'.format(
+                     e, loss, val_score['AUROC'], val_score['AUPRC'], val_score['RecK'],
+                     test_score['AUROC'], test_score['AUPRC'], test_score['RecK']))

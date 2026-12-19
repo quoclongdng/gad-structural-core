@@ -1,0 +1,78 @@
+{
+ "dataset": "reddit",
+ "split": 3,
+ "K": 100,
+ "device": "cuda",
+ "xgb_AN": {
+  "trials_done": 100,
+  "seconds": 53.3,
+  "best_trial": 96,
+  "best_config": {
+   "n_estimators": 30,
+   "eta": 0.16729945602749866,
+   "reg_lambda": 0.0,
+   "subsample": 0.75,
+   "num_layers": 2,
+   "agg": "max",
+   "booster": "gbtree"
+  },
+  "val_auprc": 0.09616934662503776,
+  "val_auprc_default": 0.06698622051230602,
+  "test_auprc": 0.06698210050090879,
+  "test_auroc": 0.6670974416131802
+ },
+ "xgb_UcoreN": {
+  "trials_done": 100,
+  "seconds": 54.27,
+  "best_trial": 96,
+  "best_config": {
+   "n_estimators": 30,
+   "eta": 0.16729945602749866,
+   "reg_lambda": 0.0,
+   "subsample": 0.75,
+   "num_layers": 2,
+   "agg": "max",
+   "booster": "gbtree"
+  },
+  "val_auprc": 0.09729715791816035,
+  "val_auprc_default": 0.06536924507522938,
+  "test_auprc": 0.07417501259146722,
+  "test_auroc": 0.6966639763249932
+ },
+ "xgb_nw_AN": {
+  "trials_done": 100,
+  "seconds": 50.16,
+  "best_trial": 9,
+  "best_config": {
+   "n_estimators": 80,
+   "eta": 0.26896807519903504,
+   "reg_lambda": 10.0,
+   "subsample": 0.75,
+   "num_layers": 2,
+   "agg": "sum",
+   "booster": "gbtree"
+  },
+  "val_auprc": 0.11281157619748335,
+  "val_auprc_default": 0.07619051484737817,
+  "test_auprc": 0.07021235869929826,
+  "test_auroc": 0.679551481609593
+ },
+ "xgb_nw_UcoreN": {
+  "trials_done": 100,
+  "seconds": 50.99,
+  "best_trial": 31,
+  "best_config": {
+   "n_estimators": 131,
+   "eta": 0.051758897781508814,
+   "reg_lambda": 0.0,
+   "subsample": 0.5,
+   "num_layers": 3,
+   "agg": "max",
+   "booster": "dart"
+  },
+  "val_auprc": 0.10703425804285843,
+  "val_auprc_default": 0.06742823498506387,
+  "test_auprc": 0.09151868600515803,
+  "test_auroc": 0.7180025494190143
+ }
+}

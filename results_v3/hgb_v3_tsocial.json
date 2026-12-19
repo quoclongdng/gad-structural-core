@@ -1,0 +1,55 @@
+{
+ "dataset": "tsocial",
+ "score_cols": [
+  "deg_in",
+  "deg_out",
+  "nb_deg_mean",
+  "nb_deg_max",
+  "nb_deg_min",
+  "nb_deg_std",
+  "pagerank",
+  "deg_und"
+ ],
+ "n_score_cols": 8,
+ "models": {
+  "F_Score": {
+   "n_features": 8,
+   "auprc_mean": 0.8827413822782102,
+   "auroc_mean": 0.9828848327903942,
+   "seconds": 47.26,
+   "runs": [
+    {
+     "auprc": 0.8827413822782102,
+     "auroc": 0.9828848327903942,
+     "n_iter": 500
+    }
+   ]
+  },
+  "U_core": {
+   "n_features": 18,
+   "auprc_mean": 0.9165585176176398,
+   "auroc_mean": 0.9903154446474394,
+   "seconds": 63.52,
+   "runs": [
+    {
+     "auprc": 0.9165585176176398,
+     "auroc": 0.9903154446474394,
+     "n_iter": 500
+    }
+   ]
+  },
+  "U_core+N": {
+   "n_features": 38,
+   "auprc_mean": 0.986694868850307,
+   "auroc_mean": 0.9987553924297536,
+   "seconds": 95.35,
+   "runs": [
+    {
+     "auprc": 0.986694868850307,
+     "auroc": 0.9987553924297536,
+     "n_iter": 500
+    }
+   ]
+  }
+ }
+}

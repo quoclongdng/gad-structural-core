@@ -1,0 +1,16 @@
+\begin{tabular}{@{}lrrlrrr@{}}
+\toprule
+Dataset & $\pi$ & $\mathrm{F}_{\text{Score}}$ & Best rerun & $r$ (best rerun) & $r$ (tuned GNN) & $r$ (published) \\
+\midrule
+Reddit & 0.033 & 0.059 & 0.072 (BWGNN) & 0.64 [0.46, 0.97]$^{\dagger}$ & 0.50 & 0.40 \\
+Weibo & 0.103 & 0.936 & 0.974 (XGB-Graph) & 0.96 [0.92, 0.98] & 0.96 & 0.96 \\
+Amazon & 0.106 & 0.551 & 0.927 (XGB-Graph) & 0.54 [0.41, 0.65] & 0.55 & 0.54 \\
+YelpChi & 0.141 & 0.319 & 0.870 (XGB-Graph) & 0.24 [0.18, 0.30] & 0.37 & 0.23 \\
+T-Finance & 0.046 & 0.735 & 0.894 (XGB-Graph) & 0.81 [0.75, 0.86] & 0.81 & 0.81 \\
+Elliptic & 0.065 & 0.174 & 0.779 (XGBoost) & 0.15 [0.09, 0.23] & 0.21 & 0.15 \\
+Tolokers & 0.218 & 0.426 & 0.500 (BWGNN) & 0.74 [0.67, 0.81] & 0.70 & 0.65 \\
+Questions & 0.030 & 0.089 & 0.166 (BWGNN) & 0.43 [0.29, 0.68]$^{\dagger}$ & 0.38 & 0.38 \\
+T-Social & 0.030 & 0.883 & 0.941 (RF-Graph) & 0.94 [0.90, 0.96] & 1.02 & 0.89 \\
+\botrule
+\end{tabular}
+\footnotetext{$\mathrm{F}_{\text{Score}}$ fits the fixed learner on $\mathrm{S}_{\text{core}}$ alone (no attribute values and no completeness or mask columns). Share $r = (\mathrm{AUPRC}_{\mathrm{F}} - \pi)/(\mathrm{AUPRC}_{\text{ref}} - \pi)$, with $\mathrm{AUPRC}_{\mathrm{F}}$ that of $\mathrm{F}_{\text{Score}}$, is reported against the best default rerun, the best tuned pure GNN in GADBench Table~4, and the best published GADBench model overall. $^{\dagger}$Low ceiling ($\mathrm{AUPRC}_{\text{ref}} - \pi < 0.20$).}

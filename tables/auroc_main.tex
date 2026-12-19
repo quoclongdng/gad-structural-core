@@ -1,0 +1,16 @@
+\begin{tabular}{@{}lrrrrrrl@{}}
+\toprule
+Dataset & A & $\mathrm{F}_{\text{Score}}$ & $\mathrm{U}_{\text{core}}$ & Best rerun & XGB-Graph & $\mathrm{U}_{\text{core}}$+N & ($\mathrm{U}_{\text{core}}$+N) $-$ XGB-Graph [95\% CI] \\
+\midrule
+Reddit & 0.666 & 0.652 & 0.699 & 0.660 & 0.670 & 0.666 & $-$0.004 [$-$0.014, +0.007] \\
+Weibo & 0.992 & 0.986 & 0.995 & 0.995 & 0.995 & 0.996 & +0.001 [$-$0.000, +0.001] \\
+Amazon & 0.983 & 0.864 & 0.987 & 0.989 & 0.988 & 0.981 & \textbf{$-$0.007 [$-$0.016, $-$0.000]} \\
+YelpChi & 0.959 & 0.751 & 0.973 & 0.962 & 0.970 & 0.973 & +0.003 [$-$0.000, +0.006] \\
+T-Finance & 0.954 & 0.914 & 0.968 & 0.968 & 0.972 & 0.974 & +0.001 [$-$0.000, +0.003] \\
+Elliptic & 0.934 & 0.744 & 0.934 & 0.915 & 0.918 & 0.910 & \textbf{$-$0.008 [$-$0.014, $-$0.004]} \\
+Tolokers & 0.753 & 0.723 & 0.819 & 0.805 & 0.819 & 0.835 & \textbf{+0.016 [+0.011, +0.021]} \\
+Questions & 0.699 & 0.671 & 0.744 & 0.707 & 0.704 & 0.719 & \textbf{+0.015 [+0.007, +0.023]} \\
+T-Social & 0.814 & 0.983 & 0.990 & 0.994 & 0.998 & 1.000 & \textbf{+0.002 [+0.001, +0.003]} \\
+\botrule
+\end{tabular}
+\footnotetext{Test AUROC counterpart of Tables~\ref{tab:rerun}--\ref{tab:floor}. Columns 2--5: fixed learner and best default rerun; columns 6--8: equal-effort tuned learner ($w = n_{-}/n_{+}$) with 95\% balanced RCM block-bootstrap intervals.}

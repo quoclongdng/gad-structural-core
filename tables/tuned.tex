@@ -1,0 +1,16 @@
+\begin{tabular}{@{}lrrlrrlr@{}}
+\toprule
+Dataset & \makecell[r]{XGB-\\Graph} & \makecell[r]{$\mathrm{U}_{\text{core}}$+N\\(weighted)} & \makecell[l]{Diff. ($w = n_{-}/n_{+}$)\\ \relax [95\% CI]} & \makecell[r]{XGB-G\\($w=1$)} & \makecell[r]{$\mathrm{U}_{\text{core}}$+N\\($w=1$)} & \makecell[l]{Diff. ($w = 1$)\\ \relax [95\% CI]} & \makecell[r]{GADBench\\Table 4} \\
+\midrule
+Reddit & 0.068 & 0.071 & \makecell[l]{+0.004\\ \relax [$-$0.003, +0.012]} & 0.078 & 0.083 & \makecell[l]{\textbf{+0.005}\\ \relax \textbf{[+0.001, +0.011]}} & 0.053 \\
+Weibo & 0.976 & 0.981 & \makecell[l]{\textbf{+0.005$^{\ast}$}\\ \relax \textbf{[+0.001, +0.010]}} & 0.977 & 0.978 & \makecell[l]{+0.001\\ \relax [$-$0.003, +0.005]} & 0.971 \\
+Amazon & 0.933 & 0.930 & \makecell[l]{$-$0.003\\ \relax [$-$0.015, +0.010]} & 0.928 & 0.937 & \makecell[l]{+0.008\\ \relax [$-$0.002, +0.020]} & 0.933 \\
+YelpChi & 0.897 & 0.912 & \makecell[l]{\textbf{+0.014$^{\ast}$}\\ \relax \textbf{[+0.006, +0.023]}} & 0.904 & 0.918 & \makecell[l]{\textbf{+0.013$^{\ast}$}\\ \relax \textbf{[+0.005, +0.022]}} & 0.911 \\
+T-Finance & 0.901 & 0.904 & \makecell[l]{\textbf{+0.003}\\ \relax \textbf{[+0.000, +0.006]}} & 0.905 & 0.909 & \makecell[l]{\textbf{+0.004$^{\ast}$}\\ \relax \textbf{[+0.002, +0.007]}} & 0.901 \\
+Elliptic & 0.780 & 0.781 & \makecell[l]{+0.001\\ \relax [$-$0.004, +0.007]} & 0.792 & 0.792 & \makecell[l]{$-$0.001\\ \relax [$-$0.007, +0.005]} & 0.778 \\
+Tolokers & 0.531 & 0.561 & \makecell[l]{\textbf{+0.030$^{\ast}$}\\ \relax \textbf{[+0.018, +0.042]}} & 0.535 & 0.568 & \makecell[l]{\textbf{+0.033$^{\ast}$}\\ \relax \textbf{[+0.022, +0.045]}} & 0.539 \\
+Questions & 0.195 & 0.202 & \makecell[l]{\textbf{+0.007}\\ \relax \textbf{[+0.001, +0.013]}} & 0.213 & 0.216 & \makecell[l]{+0.002\\ \relax [$-$0.003, +0.008]} & 0.182 \\
+T-Social & 0.978 & 0.994 & \makecell[l]{\textbf{+0.016$^{\ast}$}\\ \relax \textbf{[+0.009, +0.031]}} & 0.978 & 0.994 & \makecell[l]{\textbf{+0.016$^{\ast}$}\\ \relax \textbf{[+0.009, +0.031]}} & 0.973 \\
+\botrule
+\end{tabular}
+\footnotetext{Equal-effort random search (same configuration sequence and trial count per split: 100 trials, or 30 on Weibo, Questions and T-Social; selection on validation AUPRC). Columns 2--4 use the benchmark class weight $w = n_{-}/n_{+}$; columns 5--7 remove forced reweighting ($w=1$, matching the unweighted fixed-learner objective). Bold: 95\% balanced RCM interval excludes zero; $^{\ast}$Holm--Bonferroni adjusted $p < 0.05$ across the 9 datasets.}

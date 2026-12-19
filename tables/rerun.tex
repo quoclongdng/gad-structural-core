@@ -1,0 +1,16 @@
+\begin{tabular}{@{}lrllcl@{}}
+\toprule
+Dataset & $\mathrm{U}_{\text{core}}$ & Best default rerun & \makecell[l]{$\mathrm{U}_{\text{core}} -$ best\\ \relax [95\% CI]} & \makecell{Higher/\\ n.s./lower} & Best tuned GNN \\
+\midrule
+Reddit & 0.082 & 0.072 (BWGNN) & \makecell[l]{+0.010\\ \relax [$-$0.008, +0.029]} & 10/2/0 & 0.083 (BWGNN) \\
+Weibo & 0.969 & 0.974 (XGB-Graph) & \makecell[l]{$-$0.005\\ \relax [$-$0.020, +0.004]} & 10/2/0 & 0.968 (GAS) \\
+Amazon & 0.941 & 0.927 (XGB-Graph) & \makecell[l]{+0.014\\ \relax [$-$0.001, +0.028]} & 11/1/0 & 0.915 (BWGNN) \\
+YelpChi & 0.897 & 0.870 (XGB-Graph) & \makecell[l]{\textbf{+0.027}\\ \relax \textbf{[+0.016, +0.038]}} & 12/0/0 & 0.615 (BWGNN) \\
+T-Finance & 0.891 & 0.894 (XGB-Graph) & \makecell[l]{$-$0.004\\ \relax [$-$0.009, +0.001]} & 10/2/0 & 0.894 (BWGNN) \\
+Elliptic & 0.779 & 0.779 (XGBoost) & \makecell[l]{+0.000\\ \relax [$-$0.007, +0.007]} & 8/4/0 & 0.578 (SAGE) \\
+Tolokers & 0.537 & 0.500 (BWGNN) & \makecell[l]{\textbf{+0.037}\\ \relax \textbf{[+0.017, +0.055]}} & 12/0/0 & 0.514 (SAGE) \\
+Questions & 0.224 & 0.166 (BWGNN) & \makecell[l]{\textbf{+0.057}\\ \relax \textbf{[+0.043, +0.069]}} & 12/0/0 & 0.186 (BWGNN) \\
+T-Social & 0.917 & 0.941 (RF-Graph) & \makecell[l]{\textbf{$-$0.025}\\ \relax \textbf{[$-$0.040, $-$0.005]}} & 7/1/1 & 0.868 (GHRN) \\
+\botrule
+\end{tabular}
+\footnotetext{Untuned $\mathrm{U}_{\text{core}}$ ($\mathrm{S}_{\text{core}} + x$, fixed learner) against 12 rerun benchmark models at default settings (T-Social: 9 models, first split) with 95\% size-balanced RCM graph block-bootstrap intervals ($G=200$). Last column: best tuned pure GNN reported in Table~4 of GADBench \citep{tang2023gadbench}.}

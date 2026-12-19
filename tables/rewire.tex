@@ -1,0 +1,22 @@
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Dataset & Rewiring scheme & Edges changed & AUPRC of $\mathrm{F}_{\text{Score}}$ & Lift retained \\
+\midrule
+Tolokers & original graph & -- & 0.418 & 1.00 \\
+ & degree sequence kept & 0.88 & 0.272--0.289 & 0.27--0.35 \\
+ & joint degree matrix kept & 0.81 & 0.293--0.301 & 0.37--0.41 \\
+ & 30\% of edges removed & -- & 0.387--0.401 & 0.84--0.91 \\
+ & 50\% of edges removed & -- & 0.374--0.384 & 0.78--0.83 \\
+Weibo & original graph & -- & 0.919 & 1.00 \\
+ & degree sequence kept & 0.92 & 0.376--0.388 & 0.33--0.35 \\
+ & joint degree matrix kept & 0.75 & 0.363--0.405 & 0.32--0.37 \\
+ & 30\% of edges removed & -- & 0.902--0.916 & 0.98--1.00 \\
+ & 50\% of edges removed & -- & 0.905--0.910 & 0.98--0.99 \\
+T-Finance & original graph & -- & 0.751 & 1.00 \\
+ & degree sequence kept & 0.45 & 0.126--0.134 & 0.11--0.13 \\
+ & joint degree matrix kept & 0.25 & 0.184--0.194 & 0.20--0.21 \\
+ & 30\% of edges removed & -- & 0.723--0.730 & 0.96--0.97 \\
+ & 50\% of edges removed & -- & 0.705--0.720 & 0.93--0.96 \\
+\botrule
+\end{tabular}
+\footnotetext{Pure $O(|E|)$ structural core $\mathrm{S}_{\text{core}}$ recomputed on each modified simple undirected graph and refitted on the first split (ranges across 3 seeds), so the original-graph rows differ slightly from the ten-split values of Table~\ref{tab:floor}. Lift is AUPRC minus $\pi$.}

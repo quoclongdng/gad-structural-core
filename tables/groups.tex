@@ -1,0 +1,16 @@
+\begin{tabular}{@{}lrrrrrrll@{}}
+\toprule
+Dataset & A & $\mathrm{U}_{\text{core}}$ & $\mathrm{U}_{\text{full}}$ & A+N & $\mathrm{U}_{\text{core}}$+N & $\mathrm{U}_{\text{full}}$+N & \makecell[l]{($\mathrm{U}_{\text{core}}$+N) $-$ (A+N)\\ \relax [95\% CI]} & \makecell[l]{($\mathrm{U}_{\text{core}}$+N) $-$ ($\mathrm{U}_{\text{full}}$+N)\\ \relax [95\% CI]} \\
+\midrule
+Reddit & 0.070 & 0.082 & 0.079 & 0.074 & 0.081 & 0.081 & \makecell[l]{\textbf{+0.007}\\ \relax \textbf{[+0.002, +0.014]}} & \makecell[l]{$-$0.000\\ \relax [$-$0.003, +0.003]} \\
+Weibo & 0.954 & 0.969 & 0.973 & 0.976 & 0.981 & 0.982 & \makecell[l]{\textbf{+0.005}\\ \relax \textbf{[+0.002, +0.009]}} & \makecell[l]{$-$0.001\\ \relax [$-$0.002, +0.000]} \\
+Amazon & 0.923 & 0.941 & 0.949 & 0.933 & 0.942 & 0.944 & \makecell[l]{+0.009\\ \relax [$-$0.001, +0.020]} & \makecell[l]{$-$0.002\\ \relax [$-$0.009, +0.004]} \\
+YelpChi & 0.852 & 0.897 & 0.897 & 0.888 & 0.914 & 0.914 & \makecell[l]{\textbf{+0.027}\\ \relax \textbf{[+0.018, +0.035]}} & \makecell[l]{+0.000\\ \relax [$-$0.002, +0.003]} \\
+T-Finance & 0.820 & 0.891 & 0.891 & 0.901 & 0.905 & 0.905 & \makecell[l]{\textbf{+0.004}\\ \relax \textbf{[+0.002, +0.006]}} & \makecell[l]{$-$0.000\\ \relax [$-$0.001, +0.001]} \\
+Elliptic & 0.782 & 0.779 & 0.782 & 0.783 & 0.781 & 0.787 & \makecell[l]{$-$0.002\\ \relax [$-$0.005, +0.000]} & \makecell[l]{\textbf{$-$0.006}\\ \relax \textbf{[$-$0.010, $-$0.004]}} \\
+Tolokers & 0.416 & 0.537 & 0.543 & 0.526 & 0.569 & 0.569 & \makecell[l]{\textbf{+0.043}\\ \relax \textbf{[+0.031, +0.055]}} & \makecell[l]{+0.000\\ \relax [$-$0.005, +0.004]} \\
+Questions & 0.201 & 0.224 & 0.227 & 0.210 & 0.215 & 0.215 & \makecell[l]{+0.005\\ \relax [$-$0.002, +0.011]} & \makecell[l]{$-$0.001\\ \relax [$-$0.005, +0.004]} \\
+T-Social & 0.176 & 0.917 & 0.963 & 0.933 & 0.987 & 0.990 & \makecell[l]{\textbf{+0.053}\\ \relax \textbf{[+0.032, +0.104]}} & \makecell[l]{\textbf{$-$0.003}\\ \relax \textbf{[$-$0.007, $-$0.002]}} \\
+\botrule
+\end{tabular}
+\footnotetext{One fixed gradient-boosting configuration for all inputs; mean test AUPRC over 10 splits (T-Social: 1 split). $\mathrm{U}_{\text{core}}$ drops all 9 completeness/mask columns and 10 super-linear or monotone structural columns from $\mathrm{U}_{\text{full}}$. Bold: 95\% balanced RCM block-bootstrap interval excludes zero.}

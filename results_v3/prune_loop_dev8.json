@@ -1,0 +1,1994 @@
+{
+ "stages": {
+  "Full_SC": {
+   "reddit": {
+    "n_feat": 29,
+    "val_X": 0.09104259922611828,
+    "test_X": 0.07935964057719708,
+    "val_XN": 0.09030857693350076,
+    "test_XN": 0.08103994400198443,
+    "val_floor": 0.06885047973967673,
+    "test_floor": 0.05969895186579629
+   },
+   "weibo": {
+    "n_feat": 29,
+    "val_X": 0.974056941972206,
+    "test_X": 0.9730363034085405,
+    "val_XN": 0.980759561202914,
+    "test_XN": 0.9815177129048355,
+    "val_floor": 0.946847513176287,
+    "test_floor": 0.9492364350026353
+   },
+   "amazon": {
+    "n_feat": 35,
+    "val_X": 0.916265180710297,
+    "test_X": 0.9486271873419797,
+    "val_XN": 0.9239066291052188,
+    "test_XN": 0.9436109853525967,
+    "val_floor": 0.5355654989868548,
+    "test_floor": 0.6393838280253534
+   },
+   "yelp": {
+    "n_feat": 35,
+    "val_X": 0.8978342321451741,
+    "test_X": 0.8970542286745695,
+    "val_XN": 0.9164162658802228,
+    "test_XN": 0.9139874977894685,
+    "val_floor": 0.3510922536633395,
+    "test_floor": 0.32544396114452223
+   },
+   "tfinance": {
+    "n_feat": 29,
+    "val_X": 0.8957761141865207,
+    "test_X": 0.8911649881940258,
+    "val_XN": 0.9067594516667175,
+    "test_XN": 0.905112429029231,
+    "val_floor": 0.8425218656016895,
+    "test_floor": 0.8325160192789827
+   },
+   "elliptic": {
+    "n_feat": 27,
+    "val_X": 0.9804126569844348,
+    "test_X": 0.7824806705294679,
+    "val_XN": 0.9868605132931941,
+    "test_XN": 0.7870831813348624,
+    "val_floor": 0.37920549330999964,
+    "test_floor": 0.19047919655323903
+   },
+   "tolokers": {
+    "n_feat": 29,
+    "val_X": 0.5376337747993378,
+    "test_X": 0.5430726636622099,
+    "val_XN": 0.5645542528091554,
+    "test_XN": 0.5690146793136364,
+    "val_floor": 0.4890387162568851,
+    "test_floor": 0.49954114466969174
+   },
+   "questions": {
+    "n_feat": 29,
+    "val_X": 0.23128249615518573,
+    "test_X": 0.22650696908041118,
+    "val_XN": 0.22857708405917534,
+    "test_XN": 0.21522656433413317,
+    "val_floor": 0.12252076850310703,
+    "test_floor": 0.11355960382212686
+   }
+  },
+  "Clean_SC_noMask_noMono": {
+   "reddit": {
+    "n_feat": 21,
+    "val_X": 0.09104259922611828,
+    "test_X": 0.07935964057719708,
+    "val_XN": 0.09030857693350076,
+    "test_XN": 0.08103994400198443,
+    "val_floor": 0.06885047973967673,
+    "test_floor": 0.05969895186579629
+   },
+   "weibo": {
+    "n_feat": 21,
+    "val_X": 0.974056941972206,
+    "test_X": 0.9730363034085405,
+    "val_XN": 0.980759561202914,
+    "test_XN": 0.9815177129048355,
+    "val_floor": 0.946847513176287,
+    "test_floor": 0.9492364350026353
+   },
+   "amazon": {
+    "n_feat": 27,
+    "val_X": 0.9128698676787922,
+    "test_X": 0.9414092901306284,
+    "val_XN": 0.9301557200599012,
+    "test_XN": 0.9405423677371145,
+    "val_floor": 0.5040883093704742,
+    "test_floor": 0.6148824720953872
+   },
+   "yelp": {
+    "n_feat": 27,
+    "val_X": 0.8978342321451741,
+    "test_X": 0.8970542286745695,
+    "val_XN": 0.9164162658802228,
+    "test_XN": 0.9139874977894685,
+    "val_floor": 0.3510922536633395,
+    "test_floor": 0.32544396114452223
+   },
+   "tfinance": {
+    "n_feat": 21,
+    "val_X": 0.8957761141865207,
+    "test_X": 0.8911649881940258,
+    "val_XN": 0.9067594516667175,
+    "test_XN": 0.905112429029231,
+    "val_floor": 0.8425218656016895,
+    "test_floor": 0.8325160192789827
+   },
+   "elliptic": {
+    "n_feat": 19,
+    "val_X": 0.9792714367650962,
+    "test_X": 0.7789211582518912,
+    "val_XN": 0.985537062092984,
+    "test_XN": 0.7828903989604805,
+    "val_floor": 0.3425885571214361,
+    "test_floor": 0.17173530666021916
+   },
+   "tolokers": {
+    "n_feat": 21,
+    "val_X": 0.5376337747993378,
+    "test_X": 0.5430726636622099,
+    "val_XN": 0.5645542528091554,
+    "test_XN": 0.5690146793136364,
+    "val_floor": 0.4890387162568851,
+    "test_floor": 0.49954114466969174
+   },
+   "questions": {
+    "n_feat": 21,
+    "val_X": 0.23128249615518573,
+    "test_X": 0.22650696908041118,
+    "val_XN": 0.22857708405917534,
+    "test_XN": 0.21522656433413317,
+    "val_floor": 0.12252076850310703,
+    "test_floor": 0.11355960382212686
+   }
+  },
+  "Clean_S_only": {
+   "reddit": {
+    "n_feat": 14,
+    "val_X": 0.09080350225426437,
+    "test_X": 0.08194785662474133,
+    "val_XN": 0.09246666802746978,
+    "test_XN": 0.08035779105398103,
+    "val_floor": 0.06678396897264886,
+    "test_floor": 0.06008119642401645
+   },
+   "weibo": {
+    "n_feat": 14,
+    "val_X": 0.974056941972206,
+    "test_X": 0.9730363034085405,
+    "val_XN": 0.980759561202914,
+    "test_XN": 0.9815177129048355,
+    "val_floor": 0.946847513176287,
+    "test_floor": 0.9492364350026353
+   },
+   "amazon": {
+    "n_feat": 20,
+    "val_X": 0.9149117350379695,
+    "test_X": 0.9395821263717344,
+    "val_XN": 0.9252185019793652,
+    "test_XN": 0.9416205870463787,
+    "val_floor": 0.47134478276775243,
+    "test_floor": 0.5725915802894408
+   },
+   "yelp": {
+    "n_feat": 20,
+    "val_X": 0.8978342321451741,
+    "test_X": 0.8970542286745695,
+    "val_XN": 0.9164162658802228,
+    "test_XN": 0.9139874977894685,
+    "val_floor": 0.34724194652939866,
+    "test_floor": 0.32235044437181826
+   },
+   "tfinance": {
+    "n_feat": 14,
+    "val_X": 0.8954470627985318,
+    "test_X": 0.8910791881060861,
+    "val_XN": 0.9063893587821197,
+    "test_XN": 0.9045910751821674,
+    "val_floor": 0.7363943416287769,
+    "test_floor": 0.7357224709692287
+   },
+   "elliptic": {
+    "n_feat": 12,
+    "val_X": 0.9792714367650962,
+    "test_X": 0.7789211582518912,
+    "val_XN": 0.985537062092984,
+    "test_XN": 0.7828903989604805,
+    "val_floor": 0.3425885571214361,
+    "test_floor": 0.17173530666021916
+   },
+   "tolokers": {
+    "n_feat": 14,
+    "val_X": 0.5353598761649045,
+    "test_X": 0.5401348636097939,
+    "val_XN": 0.5626376235501784,
+    "test_XN": 0.5679207204360296,
+    "val_floor": 0.43665020384657893,
+    "test_floor": 0.4357289154857914
+   },
+   "questions": {
+    "n_feat": 14,
+    "val_X": 0.22991166606448035,
+    "test_X": 0.2246526448257907,
+    "val_XN": 0.2263018064662043,
+    "test_XN": 0.2169633235136562,
+    "val_floor": 0.09493772644029244,
+    "test_floor": 0.08873669824606362
+   }
+  },
+  "Attributes_only": {
+   "reddit": {
+    "n_feat": 0,
+    "val_X": 0.07877124601647663,
+    "test_X": 0.07023372272344124,
+    "val_XN": 0.08494343515404701,
+    "test_XN": 0.07395174490648723,
+    "val_floor": null,
+    "test_floor": null
+   },
+   "weibo": {
+    "n_feat": 0,
+    "val_X": 0.9560261347366229,
+    "test_X": 0.9535235740260235,
+    "val_XN": 0.9733394819540274,
+    "test_XN": 0.976153021225279,
+    "val_floor": null,
+    "test_floor": null
+   },
+   "amazon": {
+    "n_feat": 0,
+    "val_X": 0.8874350040072196,
+    "test_X": 0.9225352720637134,
+    "val_XN": 0.9192243588419974,
+    "test_XN": 0.9328516483809098,
+    "val_floor": null,
+    "test_floor": null
+   },
+   "yelp": {
+    "n_feat": 0,
+    "val_X": 0.8722303534951299,
+    "test_X": 0.8521206635980267,
+    "val_XN": 0.8959261502031024,
+    "test_XN": 0.8879176445880146,
+    "val_floor": null,
+    "test_floor": null
+   },
+   "tfinance": {
+    "n_feat": 0,
+    "val_X": 0.8310644439261148,
+    "test_X": 0.8198654872045301,
+    "val_XN": 0.9027684455097005,
+    "test_XN": 0.9011044146927534,
+    "val_floor": null,
+    "test_floor": null
+   },
+   "elliptic": {
+    "n_feat": 0,
+    "val_X": 0.9806721664654428,
+    "test_X": 0.7816714504841425,
+    "val_XN": 0.9861014627698946,
+    "test_XN": 0.7829057700867834,
+    "val_floor": null,
+    "test_floor": null
+   },
+   "tolokers": {
+    "n_feat": 0,
+    "val_X": 0.411827774417567,
+    "test_X": 0.4160798353396939,
+    "val_XN": 0.5212330429056531,
+    "test_XN": 0.5259017684167666,
+    "val_floor": null,
+    "test_floor": null
+   },
+   "questions": {
+    "n_feat": 0,
+    "val_X": 0.20641420960755755,
+    "test_X": 0.20101633293191462,
+    "val_XN": 0.21996679181047146,
+    "test_XN": 0.21000154454326223,
+    "val_floor": null,
+    "test_floor": null
+   }
+  }
+ },
+ "fine_variants": {
+  "S_P1toP5_noHop2": {
+   "avg_cols": 14.25,
+   "mean_val_X": 0.6893768170219988,
+   "mean_val_XN": 0.6992376798106248,
+   "mean_val_floor": 0.4323634772302444,
+   "mean_val_joint": 0.6943072484163118,
+   "per_ds": {
+    "reddit": {
+     "n_cols": 13,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "deg_tot",
+      "wdeg_in",
+      "wdeg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "nb_deg_min",
+      "nb_deg_std",
+      "clustering",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.09106231479489248,
+     "test_X": 0.08314626774319353,
+     "val_XN": 0.09223917714124419,
+     "test_XN": 0.08204623186931699,
+     "val_floor": 0.06628521530298774,
+     "test_floor": 0.059029773190366994
+    },
+    "weibo": {
+     "n_cols": 13,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "deg_tot",
+      "wdeg_in",
+      "wdeg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "nb_deg_min",
+      "nb_deg_std",
+      "clustering",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.9739192529215638,
+     "test_X": 0.972991708075695,
+     "val_XN": 0.9807628563941263,
+     "test_XN": 0.9812446518223567,
+     "val_floor": 0.9430655058770764,
+     "test_floor": 0.9479921013636676
+    },
+    "amazon": {
+     "n_cols": 19,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "deg_tot",
+      "wdeg_in",
+      "wdeg_out",
+      "deg_in_net_upu",
+      "deg_out_net_upu",
+      "deg_in_net_usu",
+      "deg_out_net_usu",
+      "deg_in_net_uvu",
+      "deg_out_net_uvu",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "nb_deg_min",
+      "nb_deg_std",
+      "clustering",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.9122058810999866,
+     "test_X": 0.9397774659313821,
+     "val_XN": 0.9282138063088065,
+     "test_XN": 0.9433758050137545,
+     "val_floor": 0.484760104928551,
+     "test_floor": 0.5658022059848511
+    },
+    "yelp": {
+     "n_cols": 19,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "deg_tot",
+      "wdeg_in",
+      "wdeg_out",
+      "deg_in_net_rsr",
+      "deg_out_net_rsr",
+      "deg_in_net_rtr",
+      "deg_out_net_rtr",
+      "deg_in_net_rur",
+      "deg_out_net_rur",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "nb_deg_min",
+      "nb_deg_std",
+      "clustering",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.8980629088611038,
+     "test_X": 0.8971745096105762,
+     "val_XN": 0.9145028496545959,
+     "test_XN": 0.9132702968688952,
+     "val_floor": 0.3430293700600085,
+     "test_floor": 0.3246558389257128
+    },
+    "tfinance": {
+     "n_cols": 13,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "deg_tot",
+      "wdeg_in",
+      "wdeg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "nb_deg_min",
+      "nb_deg_std",
+      "clustering",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.8949452208380153,
+     "test_X": 0.8914576653807371,
+     "val_XN": 0.9064016832792451,
+     "test_XN": 0.905251181715385,
+     "val_floor": 0.7424068657507621,
+     "test_floor": 0.7416223293716031
+    },
+    "elliptic": {
+     "n_cols": 11,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "deg_tot",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "nb_deg_min",
+      "nb_deg_std",
+      "clustering",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.9786397854257792,
+     "test_X": 0.7786400191590932,
+     "val_XN": 0.9860846950309602,
+     "test_XN": 0.7843929973001383,
+     "val_floor": 0.34737276048193033,
+     "test_floor": 0.1733476588508685
+    },
+    "tolokers": {
+     "n_cols": 13,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "deg_tot",
+      "wdeg_in",
+      "wdeg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "nb_deg_min",
+      "nb_deg_std",
+      "clustering",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.5375266237390572,
+     "test_X": 0.5403353200390763,
+     "val_XN": 0.5597145712271523,
+     "test_XN": 0.5677751442773481,
+     "val_floor": 0.4370478252970574,
+     "test_floor": 0.43686995816053287
+    },
+    "questions": {
+     "n_cols": 13,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "deg_tot",
+      "wdeg_in",
+      "wdeg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "nb_deg_min",
+      "nb_deg_std",
+      "clustering",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.22865254849559186,
+     "test_X": 0.22486096010429918,
+     "val_XN": 0.2259817994488677,
+     "test_XN": 0.2170471029687408,
+     "val_floor": 0.09494017014358176,
+     "test_floor": 0.08853243561254746
+    }
+   }
+  },
+  "S_P1toP4_fast_OE": {
+   "avg_cols": 13.25,
+   "mean_val_X": 0.6889579763079849,
+   "mean_val_XN": 0.698720881500549,
+   "mean_val_floor": 0.42907266490641705,
+   "mean_val_joint": 0.693839428904267,
+   "per_ds": {
+    "reddit": {
+     "n_cols": 12,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "deg_tot",
+      "wdeg_in",
+      "wdeg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "nb_deg_min",
+      "nb_deg_std",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.09106231479489248,
+     "test_X": 0.08314626774319353,
+     "val_XN": 0.09223917714124419,
+     "test_XN": 0.08204623186931699,
+     "val_floor": 0.06628521530298774,
+     "test_floor": 0.059029773190366994
+    },
+    "weibo": {
+     "n_cols": 12,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "deg_tot",
+      "wdeg_in",
+      "wdeg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "nb_deg_min",
+      "nb_deg_std",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.9718994737164351,
+     "test_X": 0.9712119052286787,
+     "val_XN": 0.9801881419684714,
+     "test_XN": 0.981093658651095,
+     "val_floor": 0.9375059369134353,
+     "test_floor": 0.9426863996187691
+    },
+    "amazon": {
+     "n_cols": 18,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "deg_tot",
+      "wdeg_in",
+      "wdeg_out",
+      "deg_in_net_upu",
+      "deg_out_net_upu",
+      "deg_in_net_usu",
+      "deg_out_net_usu",
+      "deg_in_net_uvu",
+      "deg_out_net_uvu",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "nb_deg_min",
+      "nb_deg_std",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.911042002276082,
+     "test_X": 0.9377682590020623,
+     "val_XN": 0.9196711281594168,
+     "test_XN": 0.9425003020701956,
+     "val_floor": 0.4766408388842823,
+     "test_floor": 0.5564221568114803
+    },
+    "yelp": {
+     "n_cols": 18,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "deg_tot",
+      "wdeg_in",
+      "wdeg_out",
+      "deg_in_net_rsr",
+      "deg_out_net_rsr",
+      "deg_in_net_rtr",
+      "deg_out_net_rtr",
+      "deg_in_net_rur",
+      "deg_out_net_rur",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "nb_deg_min",
+      "nb_deg_std",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.9018468809657036,
+     "test_X": 0.8991752372814726,
+     "val_XN": 0.9159995963861156,
+     "test_XN": 0.9141501598180776,
+     "val_floor": 0.34751411025473106,
+     "test_floor": 0.32368304239513324
+    },
+    "tfinance": {
+     "n_cols": 12,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "deg_tot",
+      "wdeg_in",
+      "wdeg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "nb_deg_min",
+      "nb_deg_std",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.8955663539154692,
+     "test_X": 0.8916276749875314,
+     "val_XN": 0.9067858629933425,
+     "test_XN": 0.9056902728276096,
+     "val_floor": 0.7399359910511599,
+     "test_floor": 0.7360363357033307
+    },
+    "elliptic": {
+     "n_cols": 10,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "deg_tot",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "nb_deg_min",
+      "nb_deg_std",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.9786397854257792,
+     "test_X": 0.7786400191590932,
+     "val_XN": 0.9860846950309602,
+     "test_XN": 0.7843929973001383,
+     "val_floor": 0.344192607922848,
+     "test_floor": 0.17239526240412403
+    },
+    "tolokers": {
+     "n_cols": 12,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "deg_tot",
+      "wdeg_in",
+      "wdeg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "nb_deg_min",
+      "nb_deg_std",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.5334552203679515,
+     "test_X": 0.539204675408339,
+     "val_XN": 0.5618013384921452,
+     "test_XN": 0.5687449265827283,
+     "val_floor": 0.4263248707069245,
+     "test_floor": 0.4279607672784095
+    },
+    "questions": {
+     "n_cols": 12,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "deg_tot",
+      "wdeg_in",
+      "wdeg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "nb_deg_min",
+      "nb_deg_std",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.2281517790015663,
+     "test_X": 0.22622336530732037,
+     "val_XN": 0.22699711183269616,
+     "test_XN": 0.2169814719224767,
+     "val_floor": 0.09418174821496705,
+     "test_floor": 0.0876830198281421
+    }
+   }
+  },
+  "S_core6_minimal": {
+   "avg_cols": 7.5,
+   "mean_val_X": 0.6878731559594927,
+   "mean_val_XN": 0.6979116272778654,
+   "mean_val_floor": 0.41655900198193735,
+   "mean_val_joint": 0.6928923916186791,
+   "per_ds": {
+    "reddit": {
+     "n_cols": 6,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "kcore",
+      "pagerank"
+     ],
+     "val_X": 0.09005804974245371,
+     "test_X": 0.08138651308528105,
+     "val_XN": 0.09079367223388973,
+     "test_XN": 0.08271863570843715,
+     "val_floor": 0.07323131158337348,
+     "test_floor": 0.06379888347837422
+    },
+    "weibo": {
+     "n_cols": 6,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "kcore",
+      "pagerank"
+     ],
+     "val_X": 0.9716666806495722,
+     "test_X": 0.9698944973698487,
+     "val_XN": 0.980080348243393,
+     "test_XN": 0.9807937360773978,
+     "val_floor": 0.9317514378364369,
+     "test_floor": 0.930166571250088
+    },
+    "amazon": {
+     "n_cols": 12,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "deg_in_net_upu",
+      "deg_out_net_upu",
+      "deg_in_net_usu",
+      "deg_out_net_usu",
+      "deg_in_net_uvu",
+      "deg_out_net_uvu",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "kcore",
+      "pagerank"
+     ],
+     "val_X": 0.9149044054271002,
+     "test_X": 0.9422967812618633,
+     "val_XN": 0.9245537449008452,
+     "test_XN": 0.9412463140762638,
+     "val_floor": 0.42781215951926105,
+     "test_floor": 0.5505429178228731
+    },
+    "yelp": {
+     "n_cols": 12,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "deg_in_net_rsr",
+      "deg_out_net_rsr",
+      "deg_in_net_rtr",
+      "deg_out_net_rtr",
+      "deg_in_net_rur",
+      "deg_out_net_rur",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "kcore",
+      "pagerank"
+     ],
+     "val_X": 0.9037559079658666,
+     "test_X": 0.8998417132233024,
+     "val_XN": 0.9125358992083819,
+     "test_XN": 0.9141833760024666,
+     "val_floor": 0.35210427712246506,
+     "test_floor": 0.32210098271520315
+    },
+    "tfinance": {
+     "n_cols": 6,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "kcore",
+      "pagerank"
+     ],
+     "val_X": 0.8934335341917372,
+     "test_X": 0.8898073942486091,
+     "val_XN": 0.9070096121586211,
+     "test_XN": 0.9056350319101281,
+     "val_floor": 0.7004192727574103,
+     "test_floor": 0.6977689213240692
+    },
+    "elliptic": {
+     "n_cols": 6,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "kcore",
+      "pagerank"
+     ],
+     "val_X": 0.9780583464324971,
+     "test_X": 0.7745482187563868,
+     "val_XN": 0.986539697380716,
+     "test_XN": 0.7840958054351981,
+     "val_floor": 0.3366591773492361,
+     "test_floor": 0.15852605200880035
+    },
+    "tolokers": {
+     "n_cols": 6,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "kcore",
+      "pagerank"
+     ],
+     "val_X": 0.5225271988722386,
+     "test_X": 0.5375305005877999,
+     "val_XN": 0.5539284356314083,
+     "test_XN": 0.5627471574230543,
+     "val_floor": 0.4144737866106025,
+     "test_floor": 0.4168187217128957
+    },
+    "questions": {
+     "n_cols": 6,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "kcore",
+      "pagerank"
+     ],
+     "val_X": 0.22858112439447656,
+     "test_X": 0.22334376585297305,
+     "val_XN": 0.22785160846566826,
+     "test_XN": 0.21388191093259623,
+     "val_floor": 0.09602059307671355,
+     "test_floor": 0.08861764783744261
+    }
+   }
+  },
+  "S_core7_with_clust": {
+   "avg_cols": 8.5,
+   "mean_val_X": 0.6890267396215233,
+   "mean_val_XN": 0.6987342869132326,
+   "mean_val_floor": 0.41954495862918395,
+   "mean_val_joint": 0.693880513267378,
+   "per_ds": {
+    "reddit": {
+     "n_cols": 7,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "clustering",
+      "kcore",
+      "pagerank"
+     ],
+     "val_X": 0.09005804974245371,
+     "test_X": 0.08138651308528105,
+     "val_XN": 0.09079367223388973,
+     "test_XN": 0.08271863570843715,
+     "val_floor": 0.07323131158337348,
+     "test_floor": 0.06379888347837422
+    },
+    "weibo": {
+     "n_cols": 7,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "clustering",
+      "kcore",
+      "pagerank"
+     ],
+     "val_X": 0.9737688639115054,
+     "test_X": 0.9723862976820975,
+     "val_XN": 0.9808112404368055,
+     "test_XN": 0.9813236176956508,
+     "val_floor": 0.9436472925052056,
+     "test_floor": 0.9407679233622357
+    },
+    "amazon": {
+     "n_cols": 13,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "deg_in_net_upu",
+      "deg_out_net_upu",
+      "deg_in_net_usu",
+      "deg_out_net_usu",
+      "deg_in_net_uvu",
+      "deg_out_net_uvu",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "clustering",
+      "kcore",
+      "pagerank"
+     ],
+     "val_X": 0.9184707903519419,
+     "test_X": 0.9454007010706326,
+     "val_XN": 0.9276346892717303,
+     "test_XN": 0.9445200667409501,
+     "val_floor": 0.4254539264857641,
+     "test_floor": 0.5575362965274703
+    },
+    "yelp": {
+     "n_cols": 13,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "deg_in_net_rsr",
+      "deg_out_net_rsr",
+      "deg_in_net_rtr",
+      "deg_out_net_rtr",
+      "deg_in_net_rur",
+      "deg_out_net_rur",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "clustering",
+      "kcore",
+      "pagerank"
+     ],
+     "val_X": 0.9019354307205102,
+     "test_X": 0.89899776235117,
+     "val_XN": 0.9161906216774248,
+     "test_XN": 0.9132211614875304,
+     "val_floor": 0.3445335480062938,
+     "test_floor": 0.3209151286105582
+    },
+    "tfinance": {
+     "n_cols": 7,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "clustering",
+      "kcore",
+      "pagerank"
+     ],
+     "val_X": 0.8931443854328851,
+     "test_X": 0.8895480400168552,
+     "val_XN": 0.9071036776834079,
+     "test_XN": 0.905526837698039,
+     "val_floor": 0.7069668139686235,
+     "test_floor": 0.706230007458138
+    },
+    "elliptic": {
+     "n_cols": 7,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "clustering",
+      "kcore",
+      "pagerank"
+     ],
+     "val_X": 0.9780583464324971,
+     "test_X": 0.7745482187563868,
+     "val_XN": 0.986539697380716,
+     "test_XN": 0.7840958054351981,
+     "val_floor": 0.3432282164454258,
+     "test_floor": 0.15974733375622496
+    },
+    "tolokers": {
+     "n_cols": 7,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "clustering",
+      "kcore",
+      "pagerank"
+     ],
+     "val_X": 0.5287913315953252,
+     "test_X": 0.5388898226555365,
+     "val_XN": 0.5546333476552396,
+     "test_XN": 0.5659824825137065,
+     "val_floor": 0.4246557967505568,
+     "test_floor": 0.4322961871721631
+    },
+    "questions": {
+     "n_cols": 7,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "clustering",
+      "kcore",
+      "pagerank"
+     ],
+     "val_X": 0.22798671878506668,
+     "test_X": 0.2254497740233175,
+     "val_XN": 0.22616734896664661,
+     "test_XN": 0.21528961069717445,
+     "val_floor": 0.09464276328822856,
+     "test_floor": 0.08834210451489674
+    }
+   }
+  },
+  "S_core5_no_kcore": {
+   "avg_cols": 6.5,
+   "mean_val_X": 0.6855788592290464,
+   "mean_val_XN": 0.6969982215275071,
+   "mean_val_floor": 0.40489992387999213,
+   "mean_val_joint": 0.6912885403782767,
+   "per_ds": {
+    "reddit": {
+     "n_cols": 5,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "pagerank"
+     ],
+     "val_X": 0.09108362471634099,
+     "test_X": 0.08251424061673147,
+     "val_XN": 0.09082930741606779,
+     "test_XN": 0.08144782945179666,
+     "val_floor": 0.06907450000198866,
+     "test_floor": 0.0637939682103363
+    },
+    "weibo": {
+     "n_cols": 5,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "pagerank"
+     ],
+     "val_X": 0.9674396064677634,
+     "test_X": 0.9670113725210958,
+     "val_XN": 0.9800818428020885,
+     "test_XN": 0.9806033598183213,
+     "val_floor": 0.9151277888133457,
+     "test_floor": 0.9155117354996914
+    },
+    "amazon": {
+     "n_cols": 11,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "deg_in_net_upu",
+      "deg_out_net_upu",
+      "deg_in_net_usu",
+      "deg_out_net_usu",
+      "deg_in_net_uvu",
+      "deg_out_net_uvu",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "pagerank"
+     ],
+     "val_X": 0.9141531248395809,
+     "test_X": 0.940764386250871,
+     "val_XN": 0.9244945321125003,
+     "test_XN": 0.9419511280157613,
+     "val_floor": 0.42378297742447224,
+     "test_floor": 0.5378144681884873
+    },
+    "yelp": {
+     "n_cols": 11,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "deg_in_net_rsr",
+      "deg_out_net_rsr",
+      "deg_in_net_rtr",
+      "deg_out_net_rtr",
+      "deg_in_net_rur",
+      "deg_out_net_rur",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "pagerank"
+     ],
+     "val_X": 0.9016538396145165,
+     "test_X": 0.8971528917837593,
+     "val_XN": 0.9114612630909843,
+     "test_XN": 0.9107198918272154,
+     "val_floor": 0.35187296569200655,
+     "test_floor": 0.32129905005647086
+    },
+    "tfinance": {
+     "n_cols": 5,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "pagerank"
+     ],
+     "val_X": 0.8903372850703984,
+     "test_X": 0.8877770625306607,
+     "val_XN": 0.9070705046998968,
+     "test_XN": 0.9052665768390258,
+     "val_floor": 0.6590367514335151,
+     "test_floor": 0.6566763230709863
+    },
+    "elliptic": {
+     "n_cols": 5,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "pagerank"
+     ],
+     "val_X": 0.9796395363039372,
+     "test_X": 0.7816899456165437,
+     "val_XN": 0.9856066471163446,
+     "test_XN": 0.7804167791047174,
+     "val_floor": 0.3242006954592007,
+     "test_floor": 0.1560276848834695
+    },
+    "tolokers": {
+     "n_cols": 5,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "pagerank"
+     ],
+     "val_X": 0.517540048994966,
+     "test_X": 0.5264142471147129,
+     "val_XN": 0.5515362305679733,
+     "test_XN": 0.5637872556448758,
+     "val_floor": 0.40106724857203113,
+     "test_floor": 0.4059284212608604
+    },
+    "questions": {
+     "n_cols": 5,
+     "col_names": [
+      "deg_in",
+      "deg_out",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "pagerank"
+     ],
+     "val_X": 0.22278380782486748,
+     "test_X": 0.22311082157370396,
+     "val_XN": 0.22490544441420135,
+     "test_XN": 0.21474629726261868,
+     "val_floor": 0.09503646364337695,
+     "test_floor": 0.08739482296492254
+    }
+   }
+  },
+  "S_core5_und_kcore": {
+   "avg_cols": 6.5,
+   "mean_val_X": 0.6886975389129557,
+   "mean_val_XN": 0.6976539397677357,
+   "mean_val_floor": 0.4055025378539511,
+   "mean_val_joint": 0.6931757393403457,
+   "per_ds": {
+    "reddit": {
+     "n_cols": 5,
+     "col_names": [
+      "nb_deg_mean",
+      "nb_deg_max",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.0896169527903848,
+     "test_X": 0.08136955898624551,
+     "val_XN": 0.09079371269291771,
+     "test_XN": 0.0827188841788117,
+     "val_floor": 0.07291906568536399,
+     "test_floor": 0.06392036371766321
+    },
+    "weibo": {
+     "n_cols": 5,
+     "col_names": [
+      "nb_deg_mean",
+      "nb_deg_max",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.9715426394048563,
+     "test_X": 0.9700365411984253,
+     "val_XN": 0.9799830667126805,
+     "test_XN": 0.9806606449973263,
+     "val_floor": 0.9342575547355182,
+     "test_floor": 0.933268605976069
+    },
+    "amazon": {
+     "n_cols": 11,
+     "col_names": [
+      "deg_in_net_upu",
+      "deg_out_net_upu",
+      "deg_in_net_usu",
+      "deg_out_net_usu",
+      "deg_in_net_uvu",
+      "deg_out_net_uvu",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.9151529166170889,
+     "test_X": 0.9435122736046159,
+     "val_XN": 0.9229506255365256,
+     "test_XN": 0.9437024591851634,
+     "val_floor": 0.42637443058153207,
+     "test_floor": 0.550547341809689
+    },
+    "yelp": {
+     "n_cols": 11,
+     "col_names": [
+      "deg_in_net_rsr",
+      "deg_out_net_rsr",
+      "deg_in_net_rtr",
+      "deg_out_net_rtr",
+      "deg_in_net_rur",
+      "deg_out_net_rur",
+      "nb_deg_mean",
+      "nb_deg_max",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.9037559079658666,
+     "test_X": 0.8998417132233024,
+     "val_XN": 0.9125358992083819,
+     "test_XN": 0.9141833760024666,
+     "val_floor": 0.352102976320451,
+     "test_floor": 0.322109423209065
+    },
+    "tfinance": {
+     "n_cols": 5,
+     "col_names": [
+      "nb_deg_mean",
+      "nb_deg_max",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.8932135777540212,
+     "test_X": 0.8897298644593687,
+     "val_XN": 0.9066926111968696,
+     "test_XN": 0.905565897929607,
+     "val_floor": 0.7007550289790905,
+     "test_floor": 0.6980975483789463
+    },
+    "elliptic": {
+     "n_cols": 5,
+     "col_names": [
+      "nb_deg_mean",
+      "nb_deg_max",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.9787199620878452,
+     "test_X": 0.7807811885679993,
+     "val_XN": 0.9861252873652168,
+     "test_XN": 0.7828208888286283,
+     "val_floor": 0.2356677019042291,
+     "test_floor": 0.10890113765214451
+    },
+    "tolokers": {
+     "n_cols": 5,
+     "col_names": [
+      "nb_deg_mean",
+      "nb_deg_max",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.5279038242202836,
+     "test_X": 0.5387391655013156,
+     "val_XN": 0.5558736015626471,
+     "test_XN": 0.5638424088092875,
+     "val_floor": 0.41931588592213426,
+     "test_floor": 0.42174837576484486
+    },
+    "questions": {
+     "n_cols": 5,
+     "col_names": [
+      "nb_deg_mean",
+      "nb_deg_max",
+      "kcore",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.22967453046329908,
+     "test_X": 0.22586087236188063,
+     "val_XN": 0.22627671386664594,
+     "test_XN": 0.2165045534802364,
+     "val_floor": 0.10262765870328978,
+     "test_floor": 0.09530368902100829
+    }
+   }
+  },
+  "S_deg_pagerank_2col": {
+   "avg_cols": 3.5,
+   "mean_val_X": 0.6812170275314196,
+   "mean_val_XN": 0.6972339837495722,
+   "mean_val_floor": 0.33779739830841155,
+   "mean_val_joint": 0.6892255056404959,
+   "per_ds": {
+    "reddit": {
+     "n_cols": 2,
+     "col_names": [
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.07998942991187548,
+     "test_X": 0.0697700973336435,
+     "val_XN": 0.08351734801360132,
+     "test_XN": 0.07312427815024442,
+     "val_floor": 0.03990548625285611,
+     "test_floor": 0.03888531623691843
+    },
+    "weibo": {
+     "n_cols": 2,
+     "col_names": [
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.9641719409216064,
+     "test_X": 0.9627175085638304,
+     "val_XN": 0.9766341761118381,
+     "test_XN": 0.9788506740592968,
+     "val_floor": 0.9066832375251004,
+     "test_floor": 0.9045836862230476
+    },
+    "amazon": {
+     "n_cols": 8,
+     "col_names": [
+      "deg_in_net_upu",
+      "deg_out_net_upu",
+      "deg_in_net_usu",
+      "deg_out_net_usu",
+      "deg_in_net_uvu",
+      "deg_out_net_uvu",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.9210657492219327,
+     "test_X": 0.938201167930971,
+     "val_XN": 0.9325238870191562,
+     "test_XN": 0.9407614510338982,
+     "val_floor": 0.4164909213355325,
+     "test_floor": 0.5256973420170159
+    },
+    "yelp": {
+     "n_cols": 8,
+     "col_names": [
+      "deg_in_net_rsr",
+      "deg_out_net_rsr",
+      "deg_in_net_rtr",
+      "deg_out_net_rtr",
+      "deg_in_net_rur",
+      "deg_out_net_rur",
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.8962007928631252,
+     "test_X": 0.8887710722300772,
+     "val_XN": 0.9176968030272048,
+     "test_XN": 0.9130696144472278,
+     "val_floor": 0.3445227711646048,
+     "test_floor": 0.3150135871372911
+    },
+    "tfinance": {
+     "n_cols": 2,
+     "col_names": [
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.8869740718081314,
+     "test_X": 0.8839586499396568,
+     "val_XN": 0.9065348178762702,
+     "test_XN": 0.9045692750520754,
+     "val_floor": 0.29570724898463474,
+     "test_floor": 0.2824115165340726
+    },
+    "elliptic": {
+     "n_cols": 2,
+     "col_names": [
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.9829390893774892,
+     "test_X": 0.7837092420828027,
+     "val_XN": 0.9862776548396056,
+     "test_XN": 0.7827927801519985,
+     "val_floor": 0.2717115346111397,
+     "test_floor": 0.1032856116421638
+    },
+    "tolokers": {
+     "n_cols": 2,
+     "col_names": [
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.49587249783023646,
+     "test_X": 0.4926783882677005,
+     "val_XN": 0.5522847576387035,
+     "test_XN": 0.5578629407397542,
+     "val_floor": 0.35433149879988557,
+     "test_floor": 0.3509804638984243
+    },
+    "questions": {
+     "n_cols": 2,
+     "col_names": [
+      "pagerank",
+      "deg_und"
+     ],
+     "val_X": 0.2225226483169597,
+     "test_X": 0.21790522236831836,
+     "val_XN": 0.22240242547019853,
+     "test_XN": 0.21236814993747782,
+     "val_floor": 0.07302648779353846,
+     "test_floor": 0.06442648114007857
+    }
+   }
+  }
+ },
+ "backward_history": [
+  {
+   "step": 0,
+   "dropped": null,
+   "primitives": [
+    "P1_deg",
+    "P2_nbdeg",
+    "P3_pagerank",
+    "P4_kcore",
+    "P5_clustering",
+    "P6_hop2"
+   ],
+   "avg_cols": 15.25,
+   "mean_val_X": 0.6896995566503283,
+   "mean_val_XN": 0.6994299474614416,
+   "mean_val_floor": 0.43034184494233696,
+   "mean_val_joint": 0.694564752055885,
+   "per_ds": {
+    "reddit": {
+     "n_cols": 14,
+     "val_X": 0.09080350225426437,
+     "test_X": 0.08194785662474133,
+     "val_XN": 0.09246666802746978,
+     "test_XN": 0.08035779105398103,
+     "val_floor": 0.06678465210213672,
+     "test_floor": 0.06008123693248586
+    },
+    "weibo": {
+     "n_cols": 14,
+     "val_X": 0.974056941972206,
+     "test_X": 0.9730363034085405,
+     "val_XN": 0.980759561202914,
+     "test_XN": 0.9815177129048355,
+     "val_floor": 0.9467925491023237,
+     "test_floor": 0.949080351327553
+    },
+    "amazon": {
+     "n_cols": 20,
+     "val_X": 0.9149117350379695,
+     "test_X": 0.9395821263717344,
+     "val_XN": 0.9252185019793652,
+     "test_XN": 0.9416205870463787,
+     "val_floor": 0.47134478276775243,
+     "test_floor": 0.5725915802894408
+    },
+    "yelp": {
+     "n_cols": 20,
+     "val_X": 0.8978342321451741,
+     "test_X": 0.8970542286745695,
+     "val_XN": 0.9164162658802228,
+     "test_XN": 0.9139874977894685,
+     "val_floor": 0.34724194652939866,
+     "test_floor": 0.32235044437181826
+    },
+    "tfinance": {
+     "n_cols": 14,
+     "val_X": 0.8954470627985318,
+     "test_X": 0.8910791881060861,
+     "val_XN": 0.9061018633992616,
+     "test_XN": 0.9044939770285023,
+     "val_floor": 0.7363943416287769,
+     "test_floor": 0.7357224709692287
+    },
+    "elliptic": {
+     "n_cols": 12,
+     "val_X": 0.9792714367650962,
+     "test_X": 0.7789211582518912,
+     "val_XN": 0.985537062092984,
+     "test_XN": 0.7828903989604805,
+     "val_floor": 0.3425885571214361,
+     "test_floor": 0.17173530666021916
+    },
+    "tolokers": {
+     "n_cols": 14,
+     "val_X": 0.5353598761649045,
+     "test_X": 0.5401348636097939,
+     "val_XN": 0.5626378506431116,
+     "test_XN": 0.5679260887142168,
+     "val_floor": 0.43665020384657893,
+     "test_floor": 0.4357289154857914
+    },
+    "questions": {
+     "n_cols": 14,
+     "val_X": 0.22991166606448035,
+     "test_X": 0.2246526448257907,
+     "val_XN": 0.2263018064662043,
+     "test_XN": 0.2169633235136562,
+     "val_floor": 0.09493772644029244,
+     "test_floor": 0.08873669824606362
+    }
+   }
+  },
+  {
+   "step": 1,
+   "dropped": "P4_kcore",
+   "primitives": [
+    "P1_deg",
+    "P2_nbdeg",
+    "P3_pagerank",
+    "P5_clustering",
+    "P6_hop2"
+   ],
+   "avg_cols": 14.25,
+   "mean_val_X": 0.6900228789603404,
+   "mean_val_XN": 0.6992959925847567,
+   "mean_val_floor": 0.4306333797900467,
+   "mean_val_joint": 0.6946594357725486,
+   "per_ds": {
+    "reddit": {
+     "n_cols": 13,
+     "val_X": 0.09275995168367002,
+     "test_X": 0.08324746696820007,
+     "val_XN": 0.09174291536390503,
+     "test_XN": 0.0800023780366063,
+     "val_floor": 0.06803813167141579,
+     "test_floor": 0.05862737773950277
+    },
+    "weibo": {
+     "n_cols": 13,
+     "val_X": 0.9721372363945726,
+     "test_X": 0.972020064831989,
+     "val_XN": 0.9806017798743418,
+     "test_XN": 0.9807845331657739,
+     "val_floor": 0.9352943844863993,
+     "test_floor": 0.9394616972702124
+    },
+    "amazon": {
+     "n_cols": 19,
+     "val_X": 0.9160963449431991,
+     "test_X": 0.9396931423655566,
+     "val_XN": 0.9229294025102807,
+     "test_XN": 0.9433528843361343,
+     "val_floor": 0.4734506721819309,
+     "test_floor": 0.5794909977764402
+    },
+    "yelp": {
+     "n_cols": 19,
+     "val_X": 0.8976961034161967,
+     "test_X": 0.8956236598843403,
+     "val_XN": 0.9157210371826088,
+     "test_XN": 0.9144197769561299,
+     "val_floor": 0.3466657958531237,
+     "test_floor": 0.31244292245048644
+    },
+    "tfinance": {
+     "n_cols": 13,
+     "val_X": 0.8933754105490086,
+     "test_X": 0.8904571198975446,
+     "val_XN": 0.9062929238253336,
+     "test_XN": 0.9050729306372084,
+     "val_floor": 0.7319061288343042,
+     "test_floor": 0.7308133260834723
+    },
+    "elliptic": {
+     "n_cols": 11,
+     "val_X": 0.9824651218453699,
+     "test_X": 0.7779753185157208,
+     "val_XN": 0.9859492104485241,
+     "test_XN": 0.7824811162413204,
+     "val_floor": 0.35790467157609135,
+     "test_floor": 0.17630913668455844
+    },
+    "tolokers": {
+     "n_cols": 13,
+     "val_X": 0.5355371609889392,
+     "test_X": 0.5381439269583247,
+     "val_XN": 0.5634179792882849,
+     "test_XN": 0.5672042933338055,
+     "val_floor": 0.4366570717817585,
+     "test_floor": 0.43470838815262025
+    },
+    "questions": {
+     "n_cols": 13,
+     "val_X": 0.23011570186176736,
+     "test_X": 0.22294126798938332,
+     "val_XN": 0.22771269218477458,
+     "test_XN": 0.21586463259013522,
+     "val_floor": 0.09515018193534985,
+     "test_floor": 0.08803876666639923
+    }
+   }
+  },
+  {
+   "step": 2,
+   "dropped": "P5_clustering",
+   "primitives": [
+    "P1_deg",
+    "P2_nbdeg",
+    "P3_pagerank",
+    "P6_hop2"
+   ],
+   "avg_cols": 13.25,
+   "mean_val_X": 0.6887903955559177,
+   "mean_val_XN": 0.7002598794837197,
+   "mean_val_floor": 0.42524866937700323,
+   "mean_val_joint": 0.6945251375198187,
+   "per_ds": {
+    "reddit": {
+     "n_cols": 12,
+     "val_X": 0.09275995168367002,
+     "test_X": 0.08324746696820007,
+     "val_XN": 0.09174291536390503,
+     "test_XN": 0.0800023780366063,
+     "val_floor": 0.06803813167141579,
+     "test_floor": 0.05862737773950277
+    },
+    "weibo": {
+     "n_cols": 12,
+     "val_X": 0.9687621616729316,
+     "test_X": 0.9691271050313086,
+     "val_XN": 0.9800770578207001,
+     "test_XN": 0.981159302578912,
+     "val_floor": 0.9335269383290357,
+     "test_floor": 0.9371375914359416
+    },
+    "amazon": {
+     "n_cols": 18,
+     "val_X": 0.9157233796656474,
+     "test_X": 0.9397040201959884,
+     "val_XN": 0.9250618437367178,
+     "test_XN": 0.9408034938889683,
+     "val_floor": 0.46312647165550985,
+     "test_floor": 0.5666766047019529
+    },
+    "yelp": {
+     "n_cols": 18,
+     "val_X": 0.8985304973842074,
+     "test_X": 0.8985511973915798,
+     "val_XN": 0.9201483540250596,
+     "test_XN": 0.9155923187617031,
+     "val_floor": 0.34454216315851827,
+     "test_floor": 0.3167675726976502
+    },
+    "tfinance": {
+     "n_cols": 12,
+     "val_X": 0.893803750834361,
+     "test_X": 0.889917252204327,
+     "val_XN": 0.9062195217546891,
+     "test_XN": 0.9043747732906866,
+     "val_floor": 0.7311535102320323,
+     "test_floor": 0.7305092875107542
+    },
+    "elliptic": {
+     "n_cols": 10,
+     "val_X": 0.9824651218453699,
+     "test_X": 0.7779753185157208,
+     "val_XN": 0.9859492104485241,
+     "test_XN": 0.7824811162413204,
+     "val_floor": 0.34101039510813835,
+     "test_floor": 0.17476882418991574
+    },
+    "tolokers": {
+     "n_cols": 12,
+     "val_X": 0.5296393596253516,
+     "test_X": 0.5360586326712747,
+     "val_XN": 0.5641132648809709,
+     "test_XN": 0.5685953632444897,
+     "val_floor": 0.42646864556986486,
+     "test_floor": 0.4251899383154865
+    },
+    "questions": {
+     "n_cols": 12,
+     "val_X": 0.22863894173580243,
+     "test_X": 0.22254576402949988,
+     "val_XN": 0.22876686783919045,
+     "test_XN": 0.21318042954952005,
+     "val_floor": 0.09412309929151105,
+     "test_floor": 0.08716184291651559
+    }
+   }
+  },
+  {
+   "step": 3,
+   "dropped": "P6_hop2",
+   "primitives": [
+    "P1_deg",
+    "P2_nbdeg",
+    "P3_pagerank"
+   ],
+   "avg_cols": 12.25,
+   "mean_val_X": 0.6886146940410474,
+   "mean_val_XN": 0.6984660397024642,
+   "mean_val_floor": 0.4283251722456038,
+   "mean_val_joint": 0.6935403668717558,
+   "per_ds": {
+    "reddit": {
+     "n_cols": 11,
+     "val_X": 0.09314066550107138,
+     "test_X": 0.08231788247106889,
+     "val_XN": 0.09126451910167588,
+     "test_XN": 0.08093048358513039,
+     "val_floor": 0.06609290541129446,
+     "test_floor": 0.058553085959030006
+    },
+    "weibo": {
+     "n_cols": 11,
+     "val_X": 0.96933555920855,
+     "test_X": 0.9689206034467116,
+     "val_XN": 0.9799117415014493,
+     "test_XN": 0.9809006298659103,
+     "val_floor": 0.9309306481059965,
+     "test_floor": 0.9362615619494031
+    },
+    "amazon": {
+     "n_cols": 17,
+     "val_X": 0.9131198386209419,
+     "test_X": 0.9409322585680495,
+     "val_XN": 0.9219788659892462,
+     "test_XN": 0.9417095746680154,
+     "val_floor": 0.48422969385070747,
+     "test_floor": 0.5509716580972979
+    },
+    "yelp": {
+     "n_cols": 17,
+     "val_X": 0.8982181052068909,
+     "test_X": 0.8972603970973696,
+     "val_XN": 0.9147970697694061,
+     "test_XN": 0.9144624301175142,
+     "val_floor": 0.34068076910322276,
+     "test_floor": 0.3185167045355489
+    },
+    "tfinance": {
+     "n_cols": 11,
+     "val_X": 0.8938576557948125,
+     "test_X": 0.8906790814041304,
+     "val_XN": 0.9068446103537022,
+     "test_XN": 0.9049550295064621,
+     "val_floor": 0.7359800007454538,
+     "test_floor": 0.7351061008839592
+    },
+    "elliptic": {
+     "n_cols": 9,
+     "val_X": 0.9818766324946628,
+     "test_X": 0.7794032581689543,
+     "val_XN": 0.9860775017935339,
+     "test_XN": 0.7808302005806305,
+     "val_floor": 0.345556485676425,
+     "test_floor": 0.17402149123233698
+    },
+    "tolokers": {
+     "n_cols": 11,
+     "val_X": 0.5314804840937295,
+     "test_X": 0.5362932622739465,
+     "val_XN": 0.563151688764736,
+     "test_XN": 0.5692309752922682,
+     "val_floor": 0.42713688902581115,
+     "test_floor": 0.42687658028056835
+    },
+    "questions": {
+     "n_cols": 11,
+     "val_X": 0.2278886114077198,
+     "test_X": 0.2237853199489444,
+     "val_XN": 0.22370232034596432,
+     "test_XN": 0.21470994665382856,
+     "val_floor": 0.09599398604591922,
+     "test_floor": 0.08952810975927297
+    }
+   }
+  },
+  {
+   "step": 4,
+   "dropped": "P3_pagerank",
+   "primitives": [
+    "P1_deg",
+    "P2_nbdeg"
+   ],
+   "avg_cols": 11.25,
+   "mean_val_X": 0.6876654801032533,
+   "mean_val_XN": 0.6974847336759004,
+   "mean_val_floor": 0.4141947535189159,
+   "mean_val_joint": 0.6925751068895769,
+   "per_ds": {
+    "reddit": {
+     "n_cols": 10,
+     "val_X": 0.08926874546047914,
+     "test_X": 0.08262187129459866,
+     "val_XN": 0.09150329674833246,
+     "test_XN": 0.08096621589605582,
+     "val_floor": 0.0681840216334685,
+     "test_floor": 0.05803891330769637
+    },
+    "weibo": {
+     "n_cols": 10,
+     "val_X": 0.9638413079869362,
+     "test_X": 0.965012908202629,
+     "val_XN": 0.9781394913750171,
+     "test_XN": 0.97878435311942,
+     "val_floor": 0.8978967392609014,
+     "test_floor": 0.9094114516115571
+    },
+    "amazon": {
+     "n_cols": 16,
+     "val_X": 0.9129063404170552,
+     "test_X": 0.941438191138434,
+     "val_XN": 0.9195877256601145,
+     "test_XN": 0.9429783421788519,
+     "val_floor": 0.4918991230794213,
+     "test_floor": 0.5466672523156022
+    },
+    "yelp": {
+     "n_cols": 16,
+     "val_X": 0.8984239825550248,
+     "test_X": 0.8994973889790499,
+     "val_XN": 0.9152170025569063,
+     "test_XN": 0.9142490138087659,
+     "val_floor": 0.32436988340697404,
+     "test_floor": 0.3212261099110313
+    },
+    "tfinance": {
+     "n_cols": 10,
+     "val_X": 0.8941256409625307,
+     "test_X": 0.891406730515134,
+     "val_XN": 0.9062944640104147,
+     "test_XN": 0.9048256707425872,
+     "val_floor": 0.7367564622791967,
+     "test_floor": 0.7338188317135491
+    },
+    "elliptic": {
+     "n_cols": 8,
+     "val_X": 0.9817602387299651,
+     "test_X": 0.7815497086122211,
+     "val_XN": 0.9852275875655737,
+     "test_XN": 0.7825365929255985,
+     "val_floor": 0.30151750587815085,
+     "test_floor": 0.13473090616925196
+    },
+    "tolokers": {
+     "n_cols": 10,
+     "val_X": 0.5325459870501902,
+     "test_X": 0.5364826113915127,
+     "val_XN": 0.5599949661766231,
+     "test_XN": 0.5664725200632514,
+     "val_floor": 0.4251971150232575,
+     "test_floor": 0.4260291213251118
+    },
+    "questions": {
+     "n_cols": 10,
+     "val_X": 0.2284515976638452,
+     "test_X": 0.22403958804091428,
+     "val_XN": 0.22391333531422078,
+     "test_XN": 0.21373293540566954,
+     "val_floor": 0.06773717758995704,
+     "test_floor": 0.06680889110656243
+    }
+   }
+  },
+  {
+   "step": 5,
+   "dropped": "P2_nbdeg",
+   "primitives": [
+    "P1_deg"
+   ],
+   "avg_cols": 7.25,
+   "mean_val_X": 0.6783161748278379,
+   "mean_val_XN": 0.69493770295599,
+   "mean_val_floor": 0.2783172483754762,
+   "mean_val_joint": 0.686626938891914,
+   "per_ds": {
+    "reddit": {
+     "n_cols": 6,
+     "val_X": 0.08085337398571436,
+     "test_X": 0.07224209140030412,
+     "val_XN": 0.08155452535257006,
+     "test_XN": 0.07409075465575014,
+     "val_floor": 0.039287155442370374,
+     "test_floor": 0.03776185233927677
+    },
+    "weibo": {
+     "n_cols": 6,
+     "val_X": 0.9577893834334976,
+     "test_X": 0.9575542250787679,
+     "val_XN": 0.9753116173230112,
+     "test_XN": 0.9776534819571214,
+     "val_floor": 0.7352920898579518,
+     "test_floor": 0.725358916253027
+    },
+    "amazon": {
+     "n_cols": 12,
+     "val_X": 0.9189613635083578,
+     "test_X": 0.9365860847186276,
+     "val_XN": 0.9290504071709152,
+     "test_XN": 0.9396477274643015,
+     "val_floor": 0.3917707403356077,
+     "test_floor": 0.51612980488176
+    },
+    "yelp": {
+     "n_cols": 12,
+     "val_X": 0.897501182650973,
+     "test_X": 0.8906947217665557,
+     "val_XN": 0.9168801436401293,
+     "test_XN": 0.9141151254338598,
+     "val_floor": 0.3316834969569825,
+     "test_floor": 0.31099702957866027
+    },
+    "tfinance": {
+     "n_cols": 6,
+     "val_X": 0.886783270356673,
+     "test_X": 0.8842874903221164,
+     "val_XN": 0.9060791164278472,
+     "test_XN": 0.9049050899946876,
+     "val_floor": 0.14455358397548407,
+     "test_floor": 0.13774926416059052
+    },
+    "elliptic": {
+     "n_cols": 4,
+     "val_X": 0.9822352098923547,
+     "test_X": 0.78006745660857,
+     "val_XN": 0.9849982053186753,
+     "test_XN": 0.7823687614771992,
+     "val_floor": 0.2422526784652149,
+     "test_floor": 0.1088676775799616
+    },
+    "tolokers": {
+     "n_cols": 6,
+     "val_X": 0.47660768943564175,
+     "test_X": 0.47549587132531823,
+     "val_XN": 0.5425877779050733,
+     "test_XN": 0.5477471976688578,
+     "val_floor": 0.2887931190805539,
+     "test_floor": 0.28798271332942793
+    },
+    "questions": {
+     "n_cols": 6,
+     "val_X": 0.22579792535949061,
+     "test_X": 0.21912222966473233,
+     "val_XN": 0.22303983050969878,
+     "test_XN": 0.21290687197399732,
+     "val_floor": 0.052905122889644496,
+     "test_floor": 0.05224861786890629
+    }
+   }
+  }
+ ]
+}
