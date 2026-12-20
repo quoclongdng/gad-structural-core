@@ -187,7 +187,7 @@ def t_tuned(M):
         'tuned', 'lrrlrrlr',
         'Dataset & \\makecell[r]{XGB-\\\\Graph} & \\makecell[r]{$\\mathrm{U}_{\\text{core}}$+N\\\\(weighted)} & \\makecell[l]{Diff. ($w = n_{-}/n_{+}$)\\\\ \\relax [95\\% CI]} & \\makecell[r]{XGB-G\\\\($w=1$)} & \\makecell[r]{$\\mathrm{U}_{\\text{core}}$+N\\\\($w=1$)} & \\makecell[l]{Diff. ($w = 1$)\\\\ \\relax [95\\% CI]} & \\makecell[r]{GADBench\\\\Table 4}',
         rows,
-        'Equal-effort random search (same configuration sequence and trial count per split: 100 trials, or 30 on Weibo, Questions and T-Social; selection on validation AUPRC). Columns 2--4 use the benchmark class weight $w = n_{-}/n_{+}$; columns 5--7 remove forced reweighting ($w=1$, matching the unweighted fixed-learner objective). Bold: 95\\% balanced RCM interval excludes zero; $^{\\ast}$Holm--Bonferroni adjusted $p < 0.05$ across the 9 datasets.',
+        'Equal-effort random search (same configuration sequence and trial count per split: 100 trials, or 30 on Weibo, Questions and T-Social; selection on validation AUPRC). Columns 2--4 use the benchmark class weight $w = n_{-}/n_{+}$; columns 5--7 remove forced reweighting ($w=1$, matching the unweighted fixed-learner objective). Bold: 95\\% balanced RCM interval excludes zero; $^{\\ast}$Holm--Bonferroni adjusted $p < 0.05$ across the 9 datasets. On T-Social the two objectives agree to three decimals ($\\Ucore$+N: $0.9942$ and $0.9944$).',
     )
 
 

@@ -40,7 +40,7 @@ that holds them (default: `./data`).
 | Convert the benchmark files to `npz` | `src/convert.py` |
 | Six structural primitives and their extraction time | `src/features.py`, `src/features2.py`, `src_v3/runtime_benchmark.py` |
 | Validation-only pruning loop on the eight development datasets | `src_v3/prune_loop.py`, `src_v3/eval_score_val.py` |
-| Exhaustive validation sweep over the 63 primitive subsets | `src_v3/lodo_subsets.py`, `src_v3/lodo_select.py` |
+| Exhaustive validation sweep over the 63 primitive subsets; test evaluation of the leave-one-dataset-out selection | `src_v3/lodo_subsets.py`, `src_v3/lodo_select.py`, `src_v3/lodo_test.py` |
 | Neighbour aggregation of XGB-Graph | `src/a2_nfeat.py` |
 | Fixed learner on the structural core, with and without attributes; rewiring controls | `src_v3/run_v3_experiments.py`, `src/g4_rewire.py` |
 | Equal-effort tuning (XGB-Graph search space) | `src/a2_tune.py`, `src_v3/cpu_parallel_tune.py` |
