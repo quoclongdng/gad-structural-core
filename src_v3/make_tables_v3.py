@@ -161,7 +161,7 @@ def t_groups(M):
         'groups', 'lrrrrrrll',
         'Dataset & A & $\\mathrm{U}_{\\text{core}}$ & $\\mathrm{U}_{\\text{full}}$ & A+N & $\\mathrm{U}_{\\text{core}}$+N & $\\mathrm{U}_{\\text{full}}$+N & \\makecell[l]{($\\mathrm{U}_{\\text{core}}$+N) $-$ (A+N)\\\\ \\relax [95\\% CI]} & \\makecell[l]{($\\mathrm{U}_{\\text{core}}$+N) $-$ ($\\mathrm{U}_{\\text{full}}$+N)\\\\ \\relax [95\\% CI]}',
         rows,
-        'One fixed gradient-boosting configuration for all inputs; mean test AUPRC over 10 splits (T-Social: 1 split). $\\mathrm{U}_{\\text{core}}$ drops all 9 completeness/mask columns and 10 super-linear or monotone structural columns from $\\mathrm{U}_{\\text{full}}$. Bold: 95\\% balanced RCM block-bootstrap interval excludes zero.',
+        'One fixed gradient-boosting configuration for all inputs; mean test AUPRC over 10 stored masks (one distinct split on Amazon, YelpChi and Elliptic; T-Social: first split). $\\mathrm{U}_{\\text{core}}$ drops all 9 completeness/mask columns and 10 super-linear or monotone structural columns from $\\mathrm{U}_{\\text{full}}$. Bold: 95\\% balanced RCM block-bootstrap interval excludes zero.',
     )
 
 
@@ -187,7 +187,7 @@ def t_tuned(M):
         'tuned', 'lrrlrrlr',
         'Dataset & \\makecell[r]{XGB-\\\\Graph} & \\makecell[r]{$\\mathrm{U}_{\\text{core}}$+N\\\\(weighted)} & \\makecell[l]{Diff. ($w = n_{-}/n_{+}$)\\\\ \\relax [95\\% CI]} & \\makecell[r]{XGB-G\\\\($w=1$)} & \\makecell[r]{$\\mathrm{U}_{\\text{core}}$+N\\\\($w=1$)} & \\makecell[l]{Diff. ($w = 1$)\\\\ \\relax [95\\% CI]} & \\makecell[r]{GADBench\\\\Table 4}',
         rows,
-        'Equal-effort random search (same configuration sequence and trial count per split: 100 trials, or 30 on Weibo, Questions and T-Social; selection on validation AUPRC). Columns 2--4 use the benchmark class weight $w = n_{-}/n_{+}$; columns 5--7 remove forced reweighting ($w=1$, matching the unweighted fixed-learner objective). Bold: 95\\% balanced RCM interval excludes zero; $^{\\ast}$Holm--Bonferroni adjusted $p < 0.05$ across the 9 datasets. On T-Social the two objectives agree to three decimals ($\\Ucore$+N: $0.9942$ and $0.9944$).',
+        'Equal-effort random search (same configuration sequence and trial count per split: 100 trials, or 30 on Weibo, Questions and T-Social; selection on validation AUPRC). Columns 2--4 use the benchmark class weight $w = n_{-}/n_{+}$; columns 5--7 remove forced reweighting ($w=1$, matching the unweighted fixed-learner objective). Bold: 95\\% balanced RCM interval excludes zero; $^{\\ast}$Holm--Bonferroni adjusted $p < 0.05$ across the 9 datasets. T-Social: first split; over all ten splits the weighted difference is $+0.020$ (95\\% interval $[0.011, 0.041]$). On T-Social the two objectives agree to three decimals ($\\Ucore$+N: $0.9942$ and $0.9944$).',
     )
 
 
@@ -218,7 +218,7 @@ def t_newmodels(M):
         'newmodels', 'llrrl',
         'Dataset & Later detector & AUPRC & $\\mathrm{U}_{\\text{core}}$+N (tuned) & Later $-$ $\\mathrm{U}_{\\text{core}}$+N (tuned) [95\\% CI]',
         rows,
-        'Fully supervised protocol; 10 splits (T-Social: 1 split). Paired differences with 95\\% size-balanced RCM block-bootstrap intervals ($G=200$). OOT: did not complete within 6 hours on one 8\\,GB GPU.',
+        'Fully supervised protocol; 10 stored masks (one distinct split on Amazon, YelpChi and Elliptic; T-Social: first split). Paired differences with 95\\% size-balanced RCM block-bootstrap intervals ($G=200$). OOT: did not complete within 6 hours on one 8\\,GB GPU.',
     )
 
 

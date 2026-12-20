@@ -128,7 +128,7 @@ def run_tuned_xgb_cuda(ds):
     N = {a: np.load(os.path.join(FEAT3, f'{ds}_{a}.npy'), mmap_mode='r') for a in ('mean', 'sum', 'max')}
 
     big = ds == 'tsocial'
-    T = 1 if big else 10
+    T = int(os.environ.get('P14_TSOCIAL_T', '1')) if big else 10
     K = 30 if ds in ('tsocial', 'weibo', 'questions') else 100
     ds_dir = os.path.join(SC_V3, ds)
     os.makedirs(ds_dir, exist_ok=True)

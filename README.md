@@ -44,6 +44,7 @@ that holds them (default: `./data`).
 | Neighbour aggregation of XGB-Graph | `src/a2_nfeat.py` |
 | Fixed learner on the structural core, with and without attributes; rewiring controls | `src_v3/run_v3_experiments.py`, `src/g4_rewire.py` |
 | Equal-effort tuning (XGB-Graph search space) | `src/a2_tune.py`, `src_v3/cpu_parallel_tune.py` |
+| Tuned comparison on the ten T-Social splits; tuned learner on the leave-one-dataset-out selection | `src_v3/run_v3_experiments.py` (`P14_TSOCIAL_T=10`), `src_v3/lodo_tuned.py`, `src_v3/splits_lodo_summary.py` |
 | Rerun of the twelve benchmark models (apply the patch to GADBench first) | `src/run_gad.py`, `src/framecheck.py` |
 | Later models (TFM4GAD, ConsisGAD, DGA-GNN) | `src/a3_tfm_feat.py`, `src/a3_tfm_run.py`, `src/b2_tfm_capped.py`, `src/b2_consisgad_patch.py`, `src/b2_dga_patch.py`, `src/b2_summary.py` |
 | Size-balanced RCM graph blocks | `src_v3/balanced_blocks.py` |
