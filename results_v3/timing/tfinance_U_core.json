@@ -1,0 +1,13 @@
+{
+ "cpu_before": 6.1,
+ "sec": 19.660525700019207,
+ "sec_setup": 17.910057900007814,
+ "device": "cpu",
+ "features_match": true,
+ "auprc": 0.891997245431842,
+ "status": "ok",
+ "process_sec": 22.77649998664856,
+ "ram_peak_gb": 1.5763664245605469,
+ "model": "U_core",
+ "dataset": "tfinance"
+}

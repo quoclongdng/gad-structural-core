@@ -1,0 +1,14 @@
+{
+ "cpu_before": 6.4,
+ "sec": 9.64830310002435,
+ "sec_setup": 3.0202028999920003,
+ "device": "cpu",
+ "features_match": true,
+ "auprc": 0.9010759839391,
+ "gpu_peak_gb": 0.0,
+ "status": "ok",
+ "process_sec": 13.035856246948242,
+ "ram_peak_gb": 1.0522918701171875,
+ "model": "U_core+N_xgb",
+ "dataset": "yelp"
+}

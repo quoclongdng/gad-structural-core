@@ -1,0 +1,37 @@
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{Time for one fit (s)} & \multicolumn{2}{c}{Memory (GB)} \\
+Model & Tolokers & YelpChi & T-Finance & T-Social & Main & GPU \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Attribute-only learners}} \\
+MLP & 2.8 & 4.7 & 2.4 & 119 & 6.4 & 3.7 \\
+Random forest & 0.7 & 2.3 & 1.1 & 187 & 10.1 & -- \\
+XGBoost & 0.7 & 1.0 & 0.9 & 32 & 6.4 & -- \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Trees with neighbour aggregation}} \\
+RF-Graph & 1.0 & 6.1 & 1.8 & 156 & 12.3 & -- \\
+XGB-Graph & 1.0 & 2.4 & 1.4 & 39 & 10.0 & -- \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{General graph neural networks}} \\
+GCN & 5.0 & 5.0 & 9.5 & 118 & 13.3 & 12.9 \\
+GraphSAGE & 3.7 & 5.3 & 7.9 & 119 & 10.7 & 11.4 \\
+GAT & 4.3 & 16 & 1\,018 & 10\,439 & 35.4 & 31.5 \\
+GIN & 4.6 & 6.1 & 5.8 & 114 & 14.7 & 14.5 \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Anomaly-specific graph neural networks}} \\
+BWGNN & 6.2 & 9.0 & 26 & 2\,498 & 15.9 & 15.8 \\
+GHRN & 6.0 & 9.1 & 30 & 1\,975 & 32.9 & 27.4 \\
+PC-GNN & 4.6 & 5.5 & 3.4 & 286 & 11.8 & 11.6 \\
+ConsisGAD & -- & 620 & 2\,559 & 3\,875 & 7.9 & 10.4 \\
+DGA-GNN & -- & 859 & 770 & 3\,749 & 39.1 & 1.8 \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Pretrained tabular model on graph features}} \\
+TFM4GAD & 163 & OOT & 599 & -- & -- & -- \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Compact structural feature set of this survey}} \\
+$\Ucore$ & 1.7 & 10 & 20 & 114 & 6.1 & -- \\
+$\Ucore$+N & 3.1 & 9.2 & 19 & 164 & 10.2 & -- \\
+$\Ucore$+N, XGB-Graph learner & 4.8 & 9.6 & 24 & 82 & 10.2 & -- \\
+\bottomrule
+\end{tabular}
+\footnotetext{One fit on the first split at the settings of Table~\ref{tab:survey}, from feature construction to test scores, without loading the data; ConsisGAD and DGA-GNN: the whole released script. $\Ucore$ and $\Ucore$+N use the fixed learner, and the last row uses the default learner of XGB-Graph; extracting $\Score$ accounts for 66--74\,s of their T-Social times. A tuned model repeats the fit for every trial. Memory: peak on T-Social, for the GPU the largest allocation by PyTorch; TFM4GAD peaks at 8.1\,GB of GPU memory on Tolokers. Measured one model at a time on an Intel i7-12700K with 64\,GB of memory and an RTX 3070 with 8\,GB. The structural sets, and all trees on T-Social, run on the CPU (GPU memory: --). Models above 8\,GB spill into main memory, which slows them, so their times describe this card and can differ by a factor of two between runs. OOT: over 6 hours. TFM4GAD was not run on T-Social.}

@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper."
-title: "How Much Graph Structure Is Enough? A Validation-Pruned Tree Baseline for Supervised Graph Anomaly Detection"
+title: "When Does Explicit Graph Structure Help Supervised Fraud and Anomaly Detection? A Reproducible Experimental Survey"
 type: software
 authors:
   - family-names: Nguyen

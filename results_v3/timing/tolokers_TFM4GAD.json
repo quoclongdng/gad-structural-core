@@ -1,0 +1,24 @@
+{
+ "cpu_before": 3.7,
+ "features": {
+  "sec": 0.5378689999924973,
+  "features_shape": [
+   11758,
+   38
+  ],
+  "features_match": true,
+  "gpu_peak_gb": 0.0,
+  "status": "ok",
+  "process_sec": 5.148423671722412,
+  "ram_peak_gb": 0.6288986206054688
+ },
+ "sec": 162.00936520000687,
+ "device": "cuda",
+ "auprc": 0.6176091606099485,
+ "gpu_peak_gb": 8.132271766662598,
+ "status": "ok",
+ "process_sec": 177.5647714138031,
+ "ram_peak_gb": 3.0109634399414062,
+ "model": "TFM4GAD",
+ "dataset": "tolokers"
+}

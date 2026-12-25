@@ -1,0 +1,13 @@
+{
+ "cpu_before": 9.3,
+ "sec": 0.9679653000202961,
+ "sec_setup": 0.27065900003071874,
+ "device": "cuda",
+ "auprc": 0.8333710772345215,
+ "gpu_peak_gb": 0.12734079360961914,
+ "status": "ok",
+ "process_sec": 7.777588605880737,
+ "ram_peak_gb": 0.9406700134277344,
+ "model": "XGBoost",
+ "dataset": "yelp"
+}

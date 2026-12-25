@@ -1,0 +1,13 @@
+{
+ "cpu_before": 3.9,
+ "sec": 187.41393510001944,
+ "sec_setup": 0.05479540000669658,
+ "device": "cpu",
+ "auprc": 0.37958957337695876,
+ "gpu_peak_gb": 0.0,
+ "status": "ok",
+ "process_sec": 197.77521920204163,
+ "ram_peak_gb": 10.13797378540039,
+ "model": "RF",
+ "dataset": "tsocial"
+}

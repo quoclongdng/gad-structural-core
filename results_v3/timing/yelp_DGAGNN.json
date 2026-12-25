@@ -1,0 +1,12 @@
+{
+ "cpu_before": 3.4,
+ "sec": 859.3131407999899,
+ "device": "cuda",
+ "auprc": 0.9461482331865985,
+ "gpu_peak_gb": 1.0152020454406738,
+ "status": "ok",
+ "process_sec": 860.2966759204865,
+ "ram_peak_gb": 1.9507064819335938,
+ "model": "DGAGNN",
+ "dataset": "yelp"
+}

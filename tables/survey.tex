@@ -1,0 +1,38 @@
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+Model & Reddit & Weibo & Amazon & YelpChi & T-Fin. & Elliptic & Tolokers & Quest. & T-Social \\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Attribute-only learners}} \\
+MLP & 0.060 & 0.848 & 0.876 & 0.476 & 0.705 & 0.226 & 0.384 & 0.152 & 0.048 \\
+Random forest & 0.057 & 0.925 & 0.898 & 0.761 & 0.809 & 0.773 & 0.364 & 0.134 & 0.380 \\
+XGBoost & 0.055 & 0.951 & 0.906 & 0.833 & 0.800 & \textbf{0.779} & 0.382 & 0.152 & 0.147 \\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Trees with neighbour aggregation}} \\
+RF-Graph & 0.061 & 0.971 & 0.918 & 0.766 & 0.893 & 0.778 & 0.499 & 0.138 & 0.941 \\
+XGB-Graph & 0.056 & 0.974 & 0.927 & 0.870 & 0.894 & 0.778 & 0.488 & 0.150 & 0.923 \\
+\midrule
+\multicolumn{10}{@{}l}{\emph{General graph neural networks}} \\
+GCN & 0.065 & 0.944 & 0.351 & 0.214 & 0.739 & 0.218 & 0.446 & 0.125 & 0.126 \\
+GraphSAGE & 0.053 & 0.856 & 0.692 & 0.541 & 0.357 & 0.309 & 0.476 & 0.166 & 0.110 \\
+GAT & 0.059 & 0.910 & 0.867 & 0.430 & 0.658 & 0.248 & 0.462 & 0.159 & 0.464$^{\ddagger}$ \\
+GIN & 0.057 & 0.906 & 0.793 & 0.365 & 0.641 & 0.234 & 0.395 & 0.127 & 0.096 \\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Anomaly-specific graph neural networks}} \\
+BWGNN & 0.072 & 0.930 & 0.892 & 0.558 & 0.866 & 0.269 & 0.500 & \textbf{0.166} & 0.446$^{\ddagger}$ \\
+GHRN & 0.072 & 0.917 & 0.895 & 0.561 & 0.867 & 0.284 & 0.498 & 0.166 & 0.282$^{\ddagger}$ \\
+PC-GNN & 0.042 & 0.819 & 0.879 & 0.438 & 0.698 & 0.355 & 0.381 & 0.145 & 0.089 \\
+ConsisGAD$^{\dagger}$ & -- & -- & 0.905 & 0.624 & 0.891 & -- & -- & -- & 0.707 \\
+DGA-GNN$^{\dagger}$ & -- & -- & 0.926 & \textbf{0.945} & 0.906 & -- & -- & -- & \textbf{0.980} \\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Pretrained tabular model on graph features}} \\
+TFM4GAD$^{\dagger}$ & \textbf{0.096} & \textbf{0.986} & \textbf{0.942} & OOT & \textbf{0.918} & OOT & \textbf{0.632} & OOT & -- \\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Compact structural feature set of this survey (fixed learner, untuned)}} \\
+\FScore{} (structure only) & 0.059 & 0.936 & 0.551 & 0.319 & 0.735 & 0.174 & 0.426 & 0.089 & 0.883 \\
+\Ucore & 0.082 & 0.969 & 0.941 & 0.897 & 0.891 & 0.779 & 0.537 & 0.224 & 0.917 \\
+\Ucore+N & 0.081 & 0.981 & 0.942 & 0.914 & 0.905 & 0.781 & 0.569 & 0.215 & 0.987 \\
+\midrule
+Positive share (test) & 0.033 & 0.103 & 0.106 & 0.141 & 0.046 & 0.065 & 0.218 & 0.030 & 0.030 \\
+\botrule
+\end{tabular}
+\footnotetext{Mean over the stored splits (T-Social: first split). Bold: highest of the fifteen surveyed models, decided before rounding. $^{\dagger}$ Published after the benchmark, run at the released configuration; the other twelve use the benchmark defaults. $^{\ddagger}$ Finishes this split but not all ten T-Social splits within 6 hours. OOT: not completed within 6 hours on one 8\,GB GPU. --: not run (Section~\ref{sec:models}).}

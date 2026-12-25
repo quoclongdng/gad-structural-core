@@ -1,0 +1,20 @@
+\begin{tabular}{@{}llrll@{}}
+\toprule
+Dataset & Learner & A+N & Degrees by relation ($\Score$) & Merged degrees only \\
+\midrule
+YelpChi & Tuned, weighted & 0.897 & \textbf{+0.014 [+0.006, +0.023]} & +0.000 [$-$0.007, +0.009] \\
+YelpChi & Tuned, $w_+ = 1$ & 0.904 & \textbf{+0.013 [+0.005, +0.022]} & \textbf{$-$0.014 [$-$0.023, $-$0.005]} \\
+YelpChi & Fixed learner & 0.888 & \textbf{+0.027 [+0.018, +0.035]} & \textbf{+0.010 [+0.004, +0.016]} \\
+Amazon & Tuned, weighted & 0.933 & $-$0.003 [$-$0.015, +0.010] & $-$0.008 [$-$0.021, +0.004] \\
+Amazon & Tuned, $w_+ = 1$ & 0.928 & +0.008 [$-$0.002, +0.020] & $-$0.007 [$-$0.020, +0.006] \\
+Amazon & Fixed learner & 0.933 & +0.009 [$-$0.001, +0.020] & +0.001 [$-$0.005, +0.008] \\
+\midrule
+Dataset & Learner & A+N$_{\text{rel}}$ & (A+N$_{\text{rel}}$) $-$ (A+N) & ($\Ucore$+N$_{\text{rel}}$) $-$ (A+N$_{\text{rel}}$) \\
+\midrule
+YelpChi & Tuned, weighted & 0.914 & \textbf{+0.016 [+0.006, +0.027]} & +0.003 [$-$0.004, +0.011] \\
+YelpChi & Tuned, $w_+ = 1$ & 0.908 & +0.004 [$-$0.008, +0.014] & \textbf{+0.009 [+0.003, +0.016]} \\
+Amazon & Tuned, weighted & 0.931 & $-$0.002 [$-$0.016, +0.014] & +0.007 [$-$0.007, +0.019] \\
+Amazon & Tuned, $w_+ = 1$ & 0.937 & +0.009 [$-$0.008, +0.028] & $-$0.002 [$-$0.016, +0.014] \\
+\bottomrule
+\end{tabular}
+\footnotetext{Upper part: test AUPRC of A+N and paired differences of $\Ucore$+N from it, with 95\% RCM block-bootstrap intervals ($G=200$). The last column drops the six per-relation degree columns, so that the structural columns and the aggregation N read the same merged edges; the search configurations are identical. Lower part: N$_{\text{rel}}$ is the same aggregation computed on each relation separately. Bold: interval excludes zero.}

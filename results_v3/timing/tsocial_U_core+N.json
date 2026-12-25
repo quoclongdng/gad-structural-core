@@ -1,0 +1,14 @@
+{
+ "cpu_before": 8.5,
+ "sec": 163.95498700003373,
+ "sec_setup": 73.80607859999873,
+ "device": "cpu",
+ "features_match": true,
+ "auprc": 0.9866689851796895,
+ "gpu_peak_gb": 0.0,
+ "status": "ok",
+ "process_sec": 170.81761527061462,
+ "ram_peak_gb": 10.172950744628906,
+ "model": "U_core+N",
+ "dataset": "tsocial"
+}

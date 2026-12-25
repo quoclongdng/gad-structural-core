@@ -1,0 +1,13 @@
+{
+ "cpu_before": 6.8,
+ "sec": 31.551350100024138,
+ "sec_setup": 0.07552210002904758,
+ "device": "cpu",
+ "auprc": 0.1472245843785091,
+ "gpu_peak_gb": 0.0,
+ "status": "ok",
+ "process_sec": 38.512853145599365,
+ "ram_peak_gb": 6.431591033935547,
+ "model": "XGBoost",
+ "dataset": "tsocial"
+}

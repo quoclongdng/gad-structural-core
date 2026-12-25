@@ -1,0 +1,14 @@
+{
+ "cpu_before": 14.1,
+ "sec": 3.0612868999596685,
+ "sec_setup": 0.3491254999535158,
+ "device": "cpu",
+ "features_match": true,
+ "auprc": 0.5634309018606879,
+ "gpu_peak_gb": 0.0,
+ "status": "ok",
+ "process_sec": 5.138075351715088,
+ "ram_peak_gb": 0.54632568359375,
+ "model": "U_core+N",
+ "dataset": "tolokers"
+}

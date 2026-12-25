@@ -1,0 +1,13 @@
+{
+ "cpu_before": 4.2,
+ "sec": 118.53294790000655,
+ "sec_setup": 0.5674576000310481,
+ "device": "cuda",
+ "auprc": 0.10996193038118188,
+ "gpu_peak_gb": 11.438269138336182,
+ "status": "ok",
+ "process_sec": 125.90029883384705,
+ "ram_peak_gb": 10.665840148925781,
+ "model": "GraphSAGE",
+ "dataset": "tsocial"
+}

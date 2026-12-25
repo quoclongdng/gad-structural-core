@@ -1,0 +1,13 @@
+{
+ "cpu_before": 4.6,
+ "sec": 10439.011627500004,
+ "sec_setup": 0.5735080000013113,
+ "device": "cuda",
+ "auprc": 0.46402180873349075,
+ "gpu_peak_gb": 31.497398376464844,
+ "status": "ok",
+ "process_sec": 10448.009419679642,
+ "ram_peak_gb": 35.416099548339844,
+ "model": "GAT",
+ "dataset": "tsocial"
+}

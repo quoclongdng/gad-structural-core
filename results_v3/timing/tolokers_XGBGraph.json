@@ -1,0 +1,13 @@
+{
+ "cpu_before": 5.1,
+ "sec": 0.9856335999793373,
+ "sec_setup": 0.42469569999957457,
+ "device": "cuda",
+ "auprc": 0.48371828538265216,
+ "gpu_peak_gb": 0.025367259979248047,
+ "status": "ok",
+ "process_sec": 8.312109231948853,
+ "ram_peak_gb": 0.9939613342285156,
+ "model": "XGBGraph",
+ "dataset": "tolokers"
+}

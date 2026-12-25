@@ -1,0 +1,13 @@
+{
+ "cpu_before": 10.9,
+ "sec": 4.289015699992888,
+ "sec_setup": 0.2262275000102818,
+ "device": "cuda",
+ "auprc": 0.43149359329243,
+ "gpu_peak_gb": 0.14896059036254883,
+ "status": "ok",
+ "process_sec": 11.946861743927002,
+ "ram_peak_gb": 1.2462577819824219,
+ "model": "GAT",
+ "dataset": "tolokers"
+}

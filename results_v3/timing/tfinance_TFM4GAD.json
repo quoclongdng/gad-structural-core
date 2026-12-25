@@ -1,0 +1,24 @@
+{
+ "cpu_before": 4.2,
+ "features": {
+  "sec": 8.070405600010417,
+  "features_shape": [
+   39357,
+   48
+  ],
+  "features_match": false,
+  "gpu_peak_gb": 0.0,
+  "status": "ok",
+  "process_sec": 31.78204846382141,
+  "ram_peak_gb": 7.126289367675781
+ },
+ "sec": 590.9537989000091,
+ "device": "cuda",
+ "auprc": 0.9180398565879723,
+ "gpu_peak_gb": 4.1923346519470215,
+ "status": "ok",
+ "process_sec": 595.5620925426483,
+ "ram_peak_gb": 1.4137077331542969,
+ "model": "TFM4GAD",
+ "dataset": "tfinance"
+}

@@ -1,0 +1,13 @@
+{
+ "cpu_before": 8.0,
+ "sec": 3.710372000001371,
+ "sec_setup": 0.23116440000012517,
+ "device": "cuda",
+ "auprc": 0.4860414083106829,
+ "gpu_peak_gb": 0.03826284408569336,
+ "status": "ok",
+ "process_sec": 11.896673917770386,
+ "ram_peak_gb": 1.1484909057617188,
+ "model": "GraphSAGE",
+ "dataset": "tolokers"
+}

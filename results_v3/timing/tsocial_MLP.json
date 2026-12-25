@@ -1,0 +1,13 @@
+{
+ "cpu_before": 5.5,
+ "sec": 119.2773946999805,
+ "sec_setup": 0.8158273999579251,
+ "device": "cuda",
+ "auprc": 0.04827085792440268,
+ "gpu_peak_gb": 3.7369256019592285,
+ "status": "ok",
+ "process_sec": 133.97169828414917,
+ "ram_peak_gb": 6.400791168212891,
+ "model": "MLP",
+ "dataset": "tsocial"
+}

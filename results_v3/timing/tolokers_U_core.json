@@ -1,0 +1,13 @@
+{
+ "cpu_before": 8.1,
+ "sec": 1.7294549000216648,
+ "sec_setup": 0.41418000002158806,
+ "device": "cpu",
+ "features_match": true,
+ "auprc": 0.5234840469968647,
+ "status": "ok",
+ "process_sec": 4.148118019104004,
+ "ram_peak_gb": 0.16771697998046875,
+ "model": "U_core",
+ "dataset": "tolokers"
+}

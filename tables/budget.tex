@@ -1,0 +1,19 @@
+\begin{tabular}{@{}lrrrrrrl@{}}
+\toprule
+ & \multicolumn{2}{c}{Precision, top 1\%} & \multicolumn{2}{c}{Precision, top 5\%} & \multicolumn{3}{c}{Recall, $K$ = number of positives} \\
+Dataset & XGB-G & $\Ucore$+N & XGB-G & $\Ucore$+N & XGB-G & $\Ucore$+N & Difference [95\% CI] \\
+\midrule
+Reddit & 0.093 & 0.121 & 0.086 & 0.085 & 0.088 & 0.095 & +0.006 [$-$0.010, +0.020] \\
+Weibo & 0.997 & 1.000 & 0.996 & 0.998 & 0.932 & 0.940 & +0.008 [$-$0.001, +0.018] \\
+Amazon & 1.000 & 1.000 & 0.988 & 0.988 & 0.864 & 0.870 & +0.005 [$-$0.025, +0.029] \\
+\quad merged degrees &  & 1.000 &  & 0.965 &  & 0.853 & $-$0.011 [$-$0.042, +0.019] \\
+YelpChi & 1.000 & 1.000 & 0.989 & 0.993 & 0.815 & 0.831 & \textbf{+0.016 [+0.003, +0.032]} \\
+\quad merged degrees &  & 1.000 &  & 0.989 &  & 0.815 & +0.001 [$-$0.013, +0.015] \\
+T-Finance & 1.000 & 1.000 & 0.790 & 0.796 & 0.846 & 0.847 & +0.001 [$-$0.002, +0.007] \\
+Elliptic & 0.994 & 1.000 & 0.899 & 0.906 & 0.727 & 0.729 & +0.003 [$-$0.004, +0.014] \\
+Tolokers & 0.738 & 0.779 & 0.664 & 0.695 & 0.524 & 0.550 & \textbf{+0.026 [+0.016, +0.039]} \\
+Questions & 0.420 & 0.428 & 0.159 & 0.166 & 0.210 & 0.223 & \textbf{+0.013 [+0.001, +0.022]} \\
+T-Social & 1.000 & 1.000 & 0.593 & 0.601 & 0.937 & 0.970 & \textbf{+0.034 [+0.024, +0.052]} \\
+\bottomrule
+\end{tabular}
+\footnotetext{Tuned XGB-Graph (XGB-G) and $\Ucore$+N with the benchmark class weight, as in Table~\ref{tab:tuned}. Budgets are shares of the test nodes. At $K$ equal to the number of positives, precision and recall coincide. Differences in precision at the top 1\% where it is below $0.99$: Reddit +0.028 [$-$0.009, +0.058], Tolokers +0.041 [$-$0.033, +0.100], Questions +0.008 [$-$0.013, +0.026]. Separated at the top 5\%: T-Social \textbf{+0.008 [+0.005, +0.014]}. Bold: interval excludes zero.}

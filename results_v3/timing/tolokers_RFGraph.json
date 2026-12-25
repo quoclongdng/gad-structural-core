@@ -1,0 +1,13 @@
+{
+ "cpu_before": 4.4,
+ "sec": 1.0093154999776743,
+ "sec_setup": 0.382741299981717,
+ "device": "cuda",
+ "auprc": 0.4970505187433687,
+ "gpu_peak_gb": 0.025367259979248047,
+ "status": "ok",
+ "process_sec": 8.367007493972778,
+ "ram_peak_gb": 0.9914512634277344,
+ "model": "RFGraph",
+ "dataset": "tolokers"
+}

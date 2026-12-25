@@ -1,0 +1,12 @@
+{
+ "cpu_before": 3.9,
+ "sec": 2559.3129306999617,
+ "device": "cuda",
+ "auprc": 0.8917820505939641,
+ "gpu_peak_gb": 4.245863914489746,
+ "status": "ok",
+ "process_sec": 2564.5004482269287,
+ "ram_peak_gb": 9.825820922851562,
+ "model": "ConsisGAD",
+ "dataset": "tfinance"
+}

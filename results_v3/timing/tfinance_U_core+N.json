@@ -1,0 +1,14 @@
+{
+ "cpu_before": 11.4,
+ "sec": 19.08298529998865,
+ "sec_setup": 15.985315400001127,
+ "device": "cpu",
+ "features_match": true,
+ "auprc": 0.9064252310603516,
+ "gpu_peak_gb": 0.0,
+ "status": "ok",
+ "process_sec": 22.19844889640808,
+ "ram_peak_gb": 1.9666481018066406,
+ "model": "U_core+N",
+ "dataset": "tfinance"
+}
